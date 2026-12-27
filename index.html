@@ -1,0 +1,1973 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Susheel Srinivas</title><meta name="description" content="Susheel Srinivas: analytics, customer success and AI automation.">
+<style>
+:root{--bg:#fbfcfe;--alt:#f3f6fb;--card:#fff;--ink:#101828;--mut:#5b6b82;--line:#e5eaf2;--acc:#2547f4;--soft:#eef2ff;--teal:#0ba5a5}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+.w{max-width:1100px;margin:auto;padding:0 24px}a{color:inherit;text-decoration:none}ul,ol{list-style:none}
+nav{position:fixed;inset:0 0 auto 0;z-index:9;background:rgba(251,252,254,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:64px}
+nav b{font-size:20px}nav b span{color:var(--acc)}nav div{display:flex;gap:26px;font-size:14px;color:var(--mut)}nav div a:hover{color:var(--acc)}
+.btn{display:inline-block;padding:11px 22px;border-radius:9px;font-weight:600;font-size:14px;border:1px solid var(--line);background:var(--card);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+#top{position:relative;overflow:hidden;min-height:100vh;display:flex;align-items:center;padding:110px 0 60px}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.6;animation:d 16s ease-in-out infinite alternate}
+@keyframes d{to{transform:translate(-40px,30px) scale(1.1)}}
+.hero{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;width:100%}
+.pill{display:inline-block;font:600 12px ui-monospace,monospace;letter-spacing:.1em;color:var(--acc);background:var(--soft);padding:6px 14px;border-radius:99px}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.05;letter-spacing:-.03em;margin:22px 0 14px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--acc),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent;display:block}
+#type{font-size:22px;color:var(--acc);min-height:36px;border-right:2px solid var(--acc);display:inline-block;padding-right:4px}
+.lead{color:var(--mut);max-width:540px;margin:16px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:36px}.stats strong{display:block;font-size:34px;color:var(--acc);line-height:1.1}.stats span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.av{position:relative;justify-self:center}.av>div{width:270px;height:310px;border-radius:24px;background:linear-gradient(145deg,var(--acc),var(--teal));display:grid;place-items:center;color:#fff;font-size:84px;font-weight:700}
+.av span{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 13px;font:12px ui-monospace,monospace;box-shadow:0 8px 24px rgba(16,24,40,.08);white-space:nowrap;animation:f 4s ease-in-out infinite alternate}
+.av span:nth-of-type(1){top:20px;left:-50px}.av span:nth-of-type(2){bottom:70px;right:-40px}.av span:nth-of-type(3){bottom:-16px;left:-20px}
+@keyframes f{to{transform:translateY(-8px)}}
+section{padding:90px 0}section:nth-of-type(odd){background:var(--alt)}
+.kick{font:600 12px ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h2{font-size:34px;letter-spacing:-.02em;margin:8px 0 10px}.sub{color:var(--mut);max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-top:36px}
+.g3{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}.g2{grid-template-columns:repeat(auto-fill,minmax(440px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;transition:transform .25s,box-shadow .25s,opacity .5s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(37,71,244,.10)}
+.card i{display:inline-grid;place-items:center;width:42px;height:42px;background:var(--soft);border-radius:10px;font-style:normal;font-size:20px;margin-bottom:14px}
+.card h3{font-size:17px;margin-bottom:6px}.card p{font-size:14.5px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.chips span{font-size:12.5px;background:var(--soft);color:var(--acc);border-radius:99px;padding:3px 11px}
+.card .when{font:12px ui-monospace,monospace;margin-top:12px}
+.time{margin-top:36px;border-left:2px solid var(--line);padding-left:28px;max-width:780px}
+.time>li{position:relative;margin-bottom:22px}.time>li:before{content:"";position:absolute;left:-36px;top:28px;width:10px;height:10px;border-radius:50%;border:2px solid var(--acc);background:var(--bg)}
+.time .role{color:var(--acc);font-weight:600}.time .when{margin:0 0 10px}
+.time ul li{font-size:14.5px;color:var(--mut);padding-left:16px;position:relative;margin-top:6px}.time ul li:before{content:"▪";position:absolute;left:0;color:var(--acc)}
+#contact{text-align:center}#contact .sub{margin:0 auto 28px}#contact .btns{justify-content:center}
+footer{padding:28px;text-align:center;font:12px ui-monospace,monospace;color:var(--mut)}
+.js .rv{opacity:0}.js .rv.in{opacity:1}
+@media(max-width:820px){nav div div,nav .w>div{display:none}.stats{gap:22px}.hero{grid-template-columns:1fr}.av{display:none}.g2{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.tag{font-size:clamp(20px,2.6vw,27px);font-weight:700;line-height:1.3;margin-top:14px;max-width:580px}
+.stack{margin-top:36px;display:grid;gap:14px}.srow{display:grid;grid-template-columns:240px 1fr;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px}
+.srow h3{font-size:16px}.srow h3 i{font-style:normal;margin-right:10px}.sline{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:4px 0}.sline .chips{margin:0}.lab{font-size:13px;color:var(--mut)}
+.time{max-width:none}.jg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}h4{font-size:12px;text-transform:uppercase;letter-spacing:.09em;margin:14px 0 4px}
+button.btn{cursor:pointer;font-family:inherit;color:var(--acc);margin-top:14px;align-self:flex-start}
+dialog{margin:auto;width:min(860px,94vw);max-height:88vh;border:1px solid var(--line);border-radius:16px;padding:30px;color:var(--ink);background:var(--card)}
+dialog::backdrop{background:rgba(16,24,40,.55)}dialog h2{font-size:26px;padding-right:40px}dialog ul{list-style:disc;padding-left:20px}
+.x{position:sticky;top:0;float:right;border:0;background:var(--soft);border-radius:8px;width:34px;height:34px;font-size:20px;cursor:pointer}
+details{border:1px solid var(--line);border-radius:10px;margin:8px 0}summary{cursor:pointer;padding:10px 14px;font:13px ui-monospace,monospace}
+pre{overflow:auto;max-height:420px;background:#0f172a;color:#e2e8f0;padding:14px;font:12px/1.5 ui-monospace,monospace}.ph{border:1px dashed var(--line);border-radius:10px;padding:18px;color:var(--mut)}
+@media(max-width:700px){.srow,.sline{grid-template-columns:1fr;gap:4px}.jg{grid-template-columns:1fr}}
+</style></head><body>
+<nav><div class="w" style="display:flex;width:100%"><b>Susheel<span>.</span></b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#mentions">Mentions</a></div><a class="btn" href="mailto:susheel.srinivas.iitkgp@gmail.com">Get in touch</a></div></nav>
+<header id="top"><div class="blob" style="width:460px;height:460px;background:#dce6ff;top:-80px;right:-80px"></div><div class="blob" style="width:340px;height:340px;background:#e4fbf6;bottom:-60px;left:-100px"></div>
+<div class="w hero"><div><span class="pill">ANALYTICS · CUSTOMER SUCCESS · AI</span><h1>Hi, I'm <em>Susheel Srinivas</em></h1><span id="type">Project Management</span>
+<p class="lead">I start with what the customer needs, back each decision with data, and put <b>AI to work</b> so teams deliver it faster.</p>
+<div class="btns"><a class="btn p" href="#projects">View my work</a><a class="btn" href="#contact">Contact me</a></div>
+<div class="stats"><div><strong>6+</strong><span>Years experience</span></div><div><strong>4</strong><span>AI agents at work</span></div><div><strong>9</strong><span>Projects in 2026</span></div><div><strong>3</strong><span>Industries</span></div></div></div>
+<div class="av"><div>SS</div><span>🛰️ Geospatial · Imagery</span><span>🤖 LLMs · Agents</span><span>🤝 Customer Success</span></div></div></header>
+<main>
+<section id="about"><div class="w"><p class="kick">About me</p><h2>Where customers, data and delivery meet</h2><p class=sub>I take a customer problem from first conversation to final sign-off: shaping the solution, running the plan and automating the repetitive work, so results arrive on time and hold up to scrutiny.</p><div class="grid g3"><article class="card rv"><i>📈</i><h3>Analytics</h3><p>Custom vegetation, clearance and LiDAR metrics that became client upsells; dashboards and reporting from fintech to media tech.</p></article><article class="card rv"><i>🗂️</i><h3>Project Engagements</h3><p>End-to-end delivery for American and European utility projects: plans, risks, stakeholders and leadership updates, on time.</p></article><article class="card rv"><i>🤝</i><h3>Customer Success</h3><p>Demos, POCs, onboarding, go-live and renewals, including leading a team of four customer success managers.</p></article><article class="card rv"><i>🤖</i><h3>AI Automation</h3><p>Built AI agents with Claude, Snowflake and Python to automate quality checks, analysis cleaning and transitions.</p></article><article class="card rv"><i>🧭</i><h3>Product Thinking</h3><p>Productised a white-label OTT platform and designed the delivery workflow for a new analytics product.</p></article><article class="card rv"><i>🚀</i><h3>Entrepreneurship</h3><p>Founding team at a seed-funded SaaS venture, earlier Senior Manager at IIT Kharagpur's Entrepreneurship Cell.</p></article></div></div></section>
+<section id="skills"><div class="w"><p class="kick">Technical skills</p><h2>Stack I work with</h2><div class="stack"><div class="srow rv"><h3><i>🤖</i>AI and automation</h3><div><div class=sline><span class=lab>Assistants</span><div class=chips><span>Claude</span><span>Codex</span><span>Gemini</span></div></div><div class=sline><span class=lab>Local models</span><div class=chips><span>Ollama</span><span>Qwen</span><span>DeepSeek</span></div></div><div class=sline><span class=lab>Patterns</span><div class=chips><span>AI agents</span><span>RAG</span></div></div></div></div><div class="srow rv"><h3><i>🗄️</i>Data and engineering</h3><div><div class=sline><span class=lab>Languages</span><div class=chips><span>SQL</span><span>Python</span></div></div><div class=sline><span class=lab>Databases</span><div class=chips><span>PostgreSQL</span><span>PostGIS</span><span>Snowflake</span></div></div><div class=sline><span class=lab>Libraries</span><div class=chips><span>GeoPandas</span><span>FastAPI</span><span>Flask</span></div></div></div></div><div class="srow rv"><h3><i>🗺️</i>Geospatial</h3><div><div class=sline><span class=lab>Tools</span><div class=chips><span>QGIS</span></div></div><div class=sline><span class=lab>Formats</span><div class=chips><span>Shapefile</span><span>GeoPackage</span></div></div><div class=sline><span class=lab>Methods</span><div class=chips><span>LiDAR analysis</span><span>Imagery procurement</span><span>Imagery validation</span></div></div></div></div><div class="srow rv"><h3><i>📊</i>BI and product</h3><div><div class=sline><span class=lab>Dashboards</span><div class=chips><span>Looker</span><span>Metabase</span><span>Superset</span><span>Tableau</span></div></div><div class=sline><span class=lab>Analytics</span><div class=chips><span>Google Analytics</span><span>Excel</span></div></div><div class=sline><span class=lab>Product</span><div class=chips><span>JIRA</span><span>Adobe XD</span></div></div></div></div><div class="srow rv"><h3><i>🤝</i>Delivery and customer</h3><div><div class=sline><span class=lab>Delivery</span><div class=chips><span>Project planning</span><span>Risk management</span><span>Stakeholder alignment</span></div></div><div class=sline><span class=lab>Customer</span><div class=chips><span>Demos and POCs</span><span>Onboarding</span><span>Renewals</span></div></div></div></div></div></div></section>
+<section id="experience"><div class="w"><p class="kick">Work experience</p><h2>Where I've applied it</h2><ol class="time"><li class="card rv"><h3>AiDASH</h3><p class="role">Engagement Manager · Customer Success and Analytics</p><p class="when">Sep 2023 – Present</p><div class="jg"><div><h4>Delivery</h4><ul><li>Own the full project lifecycle for American and European utility projects.</li>
+<li>100% on-time delivery and 100% pilot-to-SaaS conversion across the team.</li>
+<li>Delivered across 3 product portfolios.</li></ul></div><div><h4>Team</h4><ul><li>Lead and mentor 3 Business Analysts and 2 Solution Engineers.</li>
+<li>Onboard new analysts and engagement managers onto complex projects.</li></ul></div><div><h4>Analytics and product</h4><ul><li>Created custom metrics: clearance, density, overhang, hazard trees, predicted trim year.</li>
+<li>Built analysis and a web view for grid hardening under wind scenarios.</li>
+<li>Designed and automated the delivery workflow for a new product.</li></ul></div><div><h4>AI and process</h4><ul><li>Built 4 AI agents to automate quality checks, analysis cleaning and transitions.</li>
+<li>Wrote handover documentation that cut context loss by up to about 50%.</li></ul></div></div></li><li class="card rv"><h3>Mogi I/O</h3><p class="role">Founding Team</p><p class="when">Jun 2021 – Sep 2023</p><div class="jg"><div><h4>Growth</h4><ul><li>Scaled enterprise revenue 5x and helped raise investment.</li>
+<li>Led the Google Cloud partnership; selected for YourStory Tech50, ExpertDOJO and Upekkha.</li></ul></div><div><h4>Customer success</h4><ul><li>Led 4 Customer Success Managers and 5 sales executives.</li>
+<li>Ran demos, POCs, deployment and go-live; tickets resolved in under 7 days.</li></ul></div><div><h4>Product and operations</h4><ul><li>Productised a white-label OTT platform with 10+ integrations.</li>
+<li>Owned the Sansad TV Digital Parliament tender; placed 2nd in the government demo.</li>
+<li>Built investor, KPI, cohort and P&L reporting.</li></ul></div></div></li><li class="card rv"><h3>Better.com</h3><p class="role">Associate · Data Analytics and Partnerships</p><p class="when">Jun 2020 – Jul 2021</p><div class="jg"><div><h4>Highlights</h4><ul><li>First Partnerships hire in India.</li>
+<li>Built a partner conversion dashboard and automated about 50 hours of manual work.</li>
+<li>Moved Metabase workflows to Looker and tuned SQL queries.</li>
+<li>Won Rookie of the Year and All-Star awards.</li></ul></div></div></li><li class="card rv"><h3>OYO · Unicorn India Ventures</h3><p class="role">Internships</p><p class="when">Before 2020</p><div class="jg"><div><h4>Highlights</h4><ul><li>Cut call handle time and lifted property visit conversion by 20% at OYO.</li>
+<li>Built venture-debt deal models and market analysis at Unicorn India Ventures.</li></ul></div></div></li></ol></div></section>
+<section id="projects"><div class="w"><p class="kick">Projects</p><h2>Things I've built</h2><p class=sub>Tools and studies from 2026, built with AI coding assistants.</p><div class="grid g3"><article class="card rv"><i>🧰</i><h3>Browser media and PDF toolkit</h3><p>Video, audio, PDF and file-conversion tools that run entirely in the browser, with no files sent to a server.</p><div class="chips"><span>JavaScript</span><span>WebAssembly</span><span>Offline</span></div><p class="when">Dec 2026</p><button class="btn open" data-d="browser-toolkit">Docs and code</button></article><article class="card rv"><i>⚡</i><h3>Outage risk modelling study</h3><p>Tested how well vegetation condition and outage history rank risk across a power network. History proved the strongest signal; the model is not yet ready for forecasting.</p><div class="chips"><span>Python</span><span>LightGBM</span><span>Geospatial</span></div><p class="when">Dec 2026 · Exploratory</p><button class="btn open" data-d="outage-risk">Read the docs</button></article><article class="card rv"><i>💬</i><h3>Enterprise knowledge chatbot blueprint</h3><p>An architecture and build plan for a fully local assistant over company documents.</p><div class="chips"><span>RAG</span><span>Local LLM</span></div><p class="when">Jun 2026 · Design</p><button class="btn open" data-d="knowledge-chatbot">Read the docs</button></article><article class="card rv"><i>✅</i><h3>Geodata QC automation</h3><p>A web app that runs 22 database quality checks, applies pass rules and flags the rest for analyst review.</p><div class="chips"><span>FastAPI</span><span>PostGIS</span><span>HTML</span></div><p class="when">May 2026</p><button class="btn open" data-d="geodata-qc">Read the docs</button></article><article class="card rv"><i>📑</i><h3>Document intelligence extractor</h3><p>Turns long technical and contract documents into structured tables of schedules, formulae, specifications and scope.</p><div class="chips"><span>HTML</span><span>LLM API</span></div><p class="when">May 2026</p><button class="btn open" data-d="document-extractor">Read the docs</button></article><article class="card rv"><i>🔎</i><h3>DocLens: local document analysis</h3><p>Summarises and extracts from contracts and operations documents using an open-source model running on your own machine.</p><div class="chips"><span>Flask</span><span>Ollama</span><span>PyMuPDF</span></div><p class="when">May 2026</p><button class="btn open" data-d="doclens">Docs and code</button></article><article class="card rv"><i>🗺️</i><h3>Network segment shortlisting</h3><p>Finds continuous stretches of line of a target length and ranks them by how well they match chosen attributes.</p><div class="chips"><span>JavaScript</span><span>Shapefile</span><span>GeoPackage</span></div><p class="when">May 2026</p><button class="btn open" data-d="segment-shortlisting">Read the docs</button></article><article class="card rv"><i>📍</i><h3>Inspection priority scoring</h3><p>Scores assets for defects, groups them into inspection routes and shows the top candidates on an interactive map.</p><div class="chips"><span>GeoPandas</span><span>Leaflet</span><span>Excel</span></div><p class="when">May 2026</p><button class="btn open" data-d="inspection-priority">Read the docs</button></article><article class="card rv"><i>📋</i><h3>Data checklist analyser</h3><p>Reads a ZIP of mixed data files, matches columns to a required checklist and lists what is missing.</p><div class="chips"><span>React</span><span>File parsing</span></div><p class="when">Apr 2026</p><button class="btn open" data-d="data-checklist">Read the docs</button></article></div></div></section>
+<section id="mentions"><div class="w"><p class="kick">Mentions</p><h2>In print</h2><div class="grid g3"><a class="card rv" href="https://yourstory.com/cs/uploads/Tech50Report2021Dec-1640243176064.pdf" target="_blank" rel="noopener"><i>📰</i><h3>YourStory Tech50 report</h3><p>2021 · Lists me among the founders of Mogi I/O</p></a><a class="card rv" href="https://yourstory.com/2021/12/tech50-yoga-teacher-film-makers-video-tech-startup-mogi-helps-launch-ott-app" target="_blank" rel="noopener"><i>🎬</i><h3>YourStory feature on Mogi I/O</h3><p>2021 · Company coverage</p></a><a class="card rv" href="https://www.enterpriseitworld.com/media-tech-startup-mogi-i-o-bags-patent-for-unique-buffer-free-video-streaming-technology/" target="_blank" rel="noopener"><i>🏅</i><h3>Enterprise IT World: Mogi I/O patent</h3><p>2022 · Company coverage</p></a></div></div></section>
+<section id="education"><div class="w"><p class="kick">Education</p><h2>Academic foundation</h2><div class="grid g3"><div class="card rv"><i>🎓</i><h3>IIT Kharagpur</h3><p>B.Tech + M.Tech · 2015 – 2020</p><div class="chips"><span>Student Placement Coordinator</span><span>Entrepreneurship Cell</span><span>HULT Prize</span></div></div></div></div></section>
+<section id="contact"><div class="w"><p class="kick">Get in touch</p><h2>Let's talk</h2><p class="sub">Happy to talk analytics, AI automation or building things from zero.</p><div class="btns"><a class="btn p" href="mailto:susheel.srinivas.iitkgp@gmail.com">✉️ susheel.srinivas.iitkgp@gmail.com</a></div></div></section>
+</main><dialog id="browser-toolkit"><button class="x" aria-label="Close">×</button><h2>Browser media and PDF toolkit</h2><p>Video, audio, PDF and file tools that run in the browser with no backend.</p><h4>How it works</h4><ul><li>Vanilla JavaScript modules with WebAssembly engines such as FFmpeg</li><li>A service worker keeps the app working offline</li><li>A rule-based command box turns plain requests into a plan shown before it runs</li></ul><h4>Status</h4><p>Working build, tested in Chromium. Two bundled engines are GPL licensed.</p><h4>Code</h4><details><summary>README.md</summary><pre><code># Toolbench
+
+51 video, audio, PDF and file tools plus a plain-English command box. Everything runs in the browser.
+No backend, no API keys, no third-party requests.
+
+## Deploy to Vercel
+
+    npm i -g vercel
+    cd toolbench
+    vercel --prod
+
+Or push this folder to a Git repository and import it at vercel.com/new. Leave the settings alone:
+`vercel.json` serves `public/` as a static site, with no build step.
+
+## Run locally
+
+    npm run dev          # http://localhost:3000, same security headers as Vercel
+
+Opening index.html directly from disk will not work.
+
+## Offline
+
+The first visit saves the whole app (about 48 MB). Once the header says &quot;Ready to work offline&quot;,
+no network is needed.
+
+## The command box
+
+A rule-based parser (`public/js/agent.js`), not an AI model. It understands requests such as
+&quot;trim 0:05 to 0:20 and make it a gif&quot;, &quot;merge these and compress&quot;, &quot;extract pages 1-3&quot;.
+It shows the plan before running it.
+
+## Limits
+
+- Speed and file size depend on the device. Video encoding in the browser is single-threaded and much
+  slower than a server; very large files can run out of memory.
+- Word, Excel, PowerPoint and e-book to PDF produce image-based pages (text not selectable) with simplified layout.
+- PDF to Word / Excel recovers text and rough layout only. No OCR.
+- The video editor has a single track. Stabilisation is single-pass.
+- Text to speech uses a robotic eSpeak voice.
+- Not supported: AMR export, H.265 export, MOBI/AZW, legacy .doc/.ppt, encrypted 7z.
+- Recording needs HTTPS (Vercel provides it) and browser permission. Screen capture is desktop only.
+- Tested in Chromium. Test Safari and Firefox before relying on them.
+
+## Rebuild vendored libraries
+
+    npm install &amp;&amp; npm run vendor
+
+## Licences
+
+This is an independent implementation: no code, artwork or branding from any other site.
+Two bundled engines are GPL (FFmpeg core with x264, and meSpeak/eSpeak). If you distribute this publicly,
+comply with the GPL (publish your source and keep their notices) or replace them. Video codecs such as
+H.264 and AAC can carry patent licensing obligations for commercial use.
+</code></pre></details><details><summary>public/js/app.js</summary><pre><code>import {escapeHtml, parseTime} from &#x27;./core.js&#x27;;
+import {videoTools, audioTools} from &#x27;./media.js&#x27;;
+import {pdfTools} from &#x27;./pdf.js&#x27;;
+import {officeTools} from &#x27;./office.js&#x27;;
+import {fileTools} from &#x27;./files.js&#x27;;
+import {studioTools} from &#x27;./studio.js&#x27;;
+import {plan, kind} from &#x27;./agent.js&#x27;;
+import {cancel} from &#x27;./ffmpeg.js&#x27;;
+
+export const tools = [...studioTools, ...videoTools, ...audioTools, ...pdfTools, ...officeTools, ...fileTools];
+const byId = Object.fromEntries(tools.map(t =&gt; [t.id, t]));
+const main = document.querySelector(&#x27;main&#x27;);
+const h = html =&gt; { const t = document.createElement(&#x27;template&#x27;); t.innerHTML = html.trim(); return t.content.firstChild; };
+const size = n =&gt; n &lt; 1e6 ? `${Math.max(1, Math.round(n / 1e3))} KB` : `${(n / 1e6).toFixed(1)} MB`;
+let pending = [], cleanup = [], busy = false;
+
+const url = blob =&gt; { const u = URL.createObjectURL(blob); cleanup.push(() =&gt; URL.revokeObjectURL(u)); return u; };
+const asFile = r =&gt; new File([r.blob], r.name.split(&#x27;/&#x27;).pop(), {type: r.blob.type});
+
+function preview(blob, name) {
+  const k = kind({name, type: blob.type});
+  if (![&#x27;video&#x27;, &#x27;audio&#x27;, &#x27;image&#x27;].includes(k) || /\.(tiff|mkv|avi|flv|mpg|3gp|heic)$/i.test(name)) return null;
+  const el = document.createElement(k === &#x27;image&#x27; ? &#x27;img&#x27; : k); el.src = url(blob);
+  if (k !== &#x27;image&#x27;) { el.controls = true; el.preload = &#x27;metadata&#x27;; } else el.alt = name;
+  return el;
+}
+
+// A job area: status, progress, errors and results.
+function jobArea() {
+  const el = h(`&lt;section class=&quot;job&quot; aria-live=&quot;polite&quot;&gt;&lt;div class=&quot;running&quot; hidden&gt;&lt;progress max=&quot;1&quot;&gt;&lt;/progress&gt;&lt;span&gt;&lt;/span&gt;&lt;button&gt;Cancel&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;error&quot; hidden role=&quot;alert&quot;&gt;&lt;/div&gt;&lt;div class=&quot;notes&quot;&gt;&lt;/div&gt;&lt;div class=&quot;results&quot;&gt;&lt;/div&gt;&lt;/section&gt;`);
+  const $ = s =&gt; el.querySelector(s);
+  const api = {
+    el,
+    error(m) { $(&#x27;.error&#x27;).textContent = m; $(&#x27;.error&#x27;).hidden = false; },
+    results(list) {
+      $(&#x27;.error&#x27;).hidden = true;
+      const box = $(&#x27;.results&#x27;); box.replaceChildren(h(`&lt;div class=&quot;row&quot;&gt;&lt;h2&gt;${list.length &gt; 1 ? list.length + &#x27; files&#x27; : &#x27;Result&#x27;}&lt;/h2&gt;${list.length &gt; 1 ? &#x27;&lt;button class=&quot;zip&quot;&gt;Download all as ZIP&lt;/button&gt;&#x27; : &#x27;&#x27;}&lt;/div&gt;`));
+      const save = (blob, name) =&gt; { const a = h(&#x27;&lt;a&gt;&lt;/a&gt;&#x27;); a.href = url(blob); a.download = name.split(&#x27;/&#x27;).pop(); document.body.append(a); a.click(); a.remove(); };
+      box.querySelector(&#x27;.zip&#x27;)?.addEventListener(&#x27;click&#x27;, async () =&gt; { const {pack} = await import(&#x27;./files.js&#x27;); const z = await pack(list.map(r =&gt; ({path: r.name, file: r.blob})), &#x27;zip&#x27;, &#x27;toolbench&#x27;); save(z.blob, z.name); });
+      list.slice(0, 200).forEach((r, i) =&gt; {
+        const card = h(`&lt;article class=&quot;result&quot;&gt;&lt;div class=&quot;row&quot;&gt;&lt;span class=&quot;name&quot;&gt;&lt;/span&gt;&lt;span class=&quot;mono muted&quot;&gt;${size(r.blob.size)}&lt;/span&gt;&lt;button class=&quot;primary&quot;&gt;Download&lt;/button&gt;&lt;select aria-label=&quot;Use this file in another tool&quot;&gt;&lt;option value=&quot;&quot;&gt;Use in…&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;&lt;/article&gt;`);
+        card.querySelector(&#x27;.name&#x27;).textContent = r.name;
+        card.querySelector(&#x27;button&#x27;).onclick = () =&gt; save(r.blob, r.name);
+        const k = kind({name: r.name, type: r.blob.type}), s = card.querySelector(&#x27;select&#x27;);
+        const fits = {video: [&#x27;video-&#x27;, &#x27;audio-convert&#x27;], audio: [&#x27;audio-&#x27;], image: [&#x27;image-&#x27;, &#x27;jpg-to&#x27;, &#x27;png-to&#x27;], pdf: [&#x27;pdf-&#x27;], doc: [&#x27;document-&#x27;, &#x27;ebook-&#x27;, &#x27;word-&#x27;], sheet: [&#x27;excel-&#x27;, &#x27;document-&#x27;], archive: [&#x27;archive-&#x27;], font: [&#x27;font-&#x27;], slides: [&#x27;ppt-&#x27;], ebook: [&#x27;ebook-&#x27;]}[k] || [];
+        tools.filter(t =&gt; fits.some(f =&gt; t.id.startsWith(f)) &amp;&amp; !t.render).forEach(t =&gt; s.append(new Option(t.name, t.id)));
+        if (k === &#x27;video&#x27;) s.append(new Option(&#x27;Video editor&#x27;, &#x27;video-editor&#x27;));
+        s.onchange = () =&gt; { pending = [asFile(r)]; location.hash = &#x27;#/&#x27; + s.value; };
+        if (i &lt; 12) { const p = preview(r.blob, r.name); if (p) card.append(p); }
+        box.append(card);
+      });
+    },
+    async job(fn) {
+      if (busy) return api.error(&#x27;Another job is still running.&#x27;);
+      busy = true; let cancelled = false;
+      const run = $(&#x27;.running&#x27;), bar = run.querySelector(&#x27;progress&#x27;), label = run.querySelector(&#x27;span&#x27;);
+      run.hidden = false; bar.removeAttribute(&#x27;value&#x27;); label.textContent = &#x27;Working… the first run loads the engine&#x27;;
+      $(&#x27;.error&#x27;).hidden = true; $(&#x27;.results&#x27;).replaceChildren(); $(&#x27;.notes&#x27;).replaceChildren();
+      run.querySelector(&#x27;button&#x27;).onclick = () =&gt; { cancelled = true; cancel(); };
+      const ctx = {progress: p =&gt; { bar.value = p; label.textContent = `${Math.round(p * 100)}%`; }, status: s =&gt; label.textContent = s, note: n =&gt; $(&#x27;.notes&#x27;).append(h(`&lt;p&gt;${escapeHtml(n)}&lt;/p&gt;`))};
+      try { api.results(await fn(ctx)); }
+      catch (e) { console.error(e); api.error(cancelled ? &#x27;Cancelled.&#x27; : /memory|allocation/i.test(e.message) ? &#x27;Ran out of memory. Try a smaller or shorter file.&#x27; : e.message || String(e)); }
+      finally { busy = false; run.hidden = true; }
+    },
+  };
+  return api;
+}
+
+function dropzone(accept, multiple, onFiles) {
+  const el = h(`&lt;label class=&quot;drop&quot;&gt;&lt;input type=&quot;file&quot; ${multiple ? &#x27;multiple&#x27; : &#x27;&#x27;} accept=&quot;${accept || &#x27;&#x27;}&quot;&gt;&lt;span&gt;&lt;strong&gt;Choose ${multiple ? &#x27;files&#x27; : &#x27;a file&#x27;}&lt;/strong&gt; or drop ${multiple ? &#x27;them&#x27; : &#x27;it&#x27;} here&lt;/span&gt;&lt;/label&gt;`);
+  const input = el.querySelector(&#x27;input&#x27;);
+  input.onchange = () =&gt; { onFiles([...input.files]); input.value = &#x27;&#x27;; };
+  el.ondragover = e =&gt; { e.preventDefault(); el.classList.add(&#x27;over&#x27;); };
+  el.ondragleave = () =&gt; el.classList.remove(&#x27;over&#x27;);
+  el.ondrop = e =&gt; { e.preventDefault(); el.classList.remove(&#x27;over&#x27;); const f = [...e.dataTransfer.files]; onFiles(multiple ? f : f.slice(0, 1)); };
+  return el;
+}
+function fileList(files, redraw, ordered) {
+  const ol = h(&#x27;&lt;ol class=&quot;files&quot;&gt;&lt;/ol&gt;&#x27;);
+  files.forEach((f, i) =&gt; {
+    const li = h(`&lt;li&gt;&lt;span class=&quot;name&quot;&gt;&lt;/span&gt;&lt;span class=&quot;mono muted&quot;&gt;${size(f.size)}&lt;/span&gt;${ordered ? &#x27;&lt;button aria-label=&quot;Move up&quot;&gt;↑&lt;/button&gt;&lt;button aria-label=&quot;Move down&quot;&gt;↓&lt;/button&gt;&#x27; : &#x27;&#x27;}&lt;button aria-label=&quot;Remove&quot;&gt;✕&lt;/button&gt;&lt;/li&gt;`);
+    li.querySelector(&#x27;.name&#x27;).textContent = f.name;
+    const b = li.querySelectorAll(&#x27;button&#x27;);
+    const move = d =&gt; { const j = i + d; if (j &lt; 0 || j &gt;= files.length) return; [files[i], files[j]] = [files[j], files[i]]; redraw(); };
+    if (ordered) { b[0].onclick = () =&gt; move(-1); b[1].onclick = () =&gt; move(1); }
+    b[b.length - 1].onclick = () =&gt; { files.splice(i, 1); redraw(); };
+    ol.append(li);
+  });
+  return ol;
+}
+function field(p) {
+  const wrap = h(`&lt;label class=&quot;field ${p.type === &#x27;textarea&#x27; ? &#x27;wide&#x27; : &#x27;&#x27;} ${p.type === &#x27;checkbox&#x27; ? &#x27;check&#x27; : &#x27;&#x27;}&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/label&gt;`);
+  wrap.querySelector(&#x27;span&#x27;).textContent = p.label;
+  let el;
+  if (p.type === &#x27;select&#x27;) { el = h(&#x27;&lt;select&gt;&lt;/select&gt;&#x27;); p.options.forEach(o =&gt; el.append(Array.isArray(o) ? new Option(o[1], o[0]) : new Option(o))); }
+  else if (p.type === &#x27;textarea&#x27;) el = h(&#x27;&lt;textarea rows=&quot;3&quot;&gt;&lt;/textarea&gt;&#x27;);
+  else { el = h(`&lt;input type=&quot;${p.type}&quot;&gt;`); for (const a of [&#x27;min&#x27;, &#x27;max&#x27;, &#x27;step&#x27;, &#x27;placeholder&#x27;, &#x27;accept&#x27;]) if (p[a] != null) el[a] = p[a]; }
+  if (p.type === &#x27;checkbox&#x27;) { el.checked = !!p.default; wrap.prepend(el); }
+  else { if (p.type !== &#x27;file&#x27; &amp;&amp; p.default != null) el.value = p.default; wrap.append(el); }
+  el.name = p.id;
+  return wrap;
+}
+function readParams(tool, form, given = {}) {
+  const p = {};
+  for (const q of tool.params) {
+    const el = form?.elements[q.id];
+    let v = el ? (q.type === &#x27;checkbox&#x27; ? el.checked : q.type === &#x27;file&#x27; ? el.files[0] : el.value) : given[q.id] ?? q.default;
+    if (q.type === &#x27;number&#x27;) v = v === &#x27;&#x27; ? q.default : Number(v);
+    if (q.type === &#x27;file&#x27; &amp;&amp; !v) throw new Error(`Choose the ${q.label.toLowerCase()}.`);
+    if (q.type === &#x27;checkbox&#x27;) v = !!v;
+    p[q.id] = v;
+  }
+  return p;
+}
+
+// Preview with &quot;set start/end here&quot; buttons or a draggable rectangle.
+function sourcePreview(file, mode, form) {
+  const el = preview(file, file.name);
+  if (!el) return h(&#x27;&lt;p class=&quot;muted&quot;&gt;This format has no in-browser preview; type the values below.&lt;/p&gt;&#x27;);
+  const wrap = h(&#x27;&lt;div class=&quot;source&quot;&gt;&lt;/div&gt;&#x27;), stage = h(&#x27;&lt;div class=&quot;stage&quot;&gt;&lt;/div&gt;&#x27;);
+  stage.append(el); wrap.append(stage);
+  if (mode === &#x27;range&#x27;) {
+    const row = h(&#x27;&lt;div class=&quot;row&quot;&gt;&lt;button type=&quot;button&quot;&gt;Set start from playhead&lt;/button&gt;&lt;button type=&quot;button&quot;&gt;Set end from playhead&lt;/button&gt;&lt;/div&gt;&#x27;);
+    const [a, b] = row.querySelectorAll(&#x27;button&#x27;);
+    const t = () =&gt; { const s = el.currentTime; return `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, &#x27;0&#x27;)}`; };
+    a.onclick = () =&gt; form.elements.start.value = t(); b.onclick = () =&gt; form.elements.end.value = t();
+    wrap.append(row);
+  } else {
+    el.controls = false; el.muted = true; el.onloadedmetadata = () =&gt; el.currentTime = Math.min(1, el.duration / 2);
+    const box = h(&#x27;&lt;div class=&quot;rect&quot; hidden&gt;&lt;/div&gt;&#x27;); stage.append(box); stage.classList.add(&#x27;select&#x27;);
+    let from;
+    const at = e =&gt; { const r = el.getBoundingClientRect(); return [Math.max(0, Math.min(r.width, e.clientX - r.left)), Math.max(0, Math.min(r.height, e.clientY - r.top)), r]; };
+    stage.onpointerdown = e =&gt; { from = at(e); stage.setPointerCapture(e.pointerId); };
+    stage.onpointerup = () =&gt; from = null;
+    stage.onpointermove = e =&gt; {
+      if (!from) return;
+      const [x, y, r] = at(e), l = Math.min(x, from[0]), t = Math.min(y, from[1]), w = Math.abs(x - from[0]), hh = Math.abs(y - from[1]), k = el.videoWidth / r.width;
+      box.hidden = false; Object.assign(box.style, {left: l + &#x27;px&#x27;, top: t + &#x27;px&#x27;, width: w + &#x27;px&#x27;, height: hh + &#x27;px&#x27;});
+      for (const [n, v] of [[&#x27;x&#x27;, l], [&#x27;y&#x27;, t], [&#x27;w&#x27;, w], [&#x27;h&#x27;, hh]]) form.elements[n].value = Math.round(v * k);
+    };
+  }
+  return wrap;
+}
+
+function toolPage(tool) {
+  main.append(h(`&lt;header class=&quot;tool-head&quot;&gt;&lt;a href=&quot;#/&quot;&gt;← All tools&lt;/a&gt;&lt;h1&gt;${tool.name}&lt;/h1&gt;&lt;p&gt;${tool.desc}&lt;/p&gt;&lt;/header&gt;`));
+  const job = jobArea();
+  if (tool.render) {
+    const root = h(&#x27;&lt;div&gt;&lt;/div&gt;&#x27;); main.append(root, job.el);
+    const stop = tool.render(root, {...job, pending}); pending = []; if (stop) cleanup.push(stop);
+    return;
+  }
+  const files = tool.input ? pending.splice(0, tool.input.multiple ? Infinity : 1) : []; pending = [];
+  const listBox = h(&#x27;&lt;div&gt;&lt;/div&gt;&#x27;), previewBox = h(&#x27;&lt;div&gt;&lt;/div&gt;&#x27;), form = h(&#x27;&lt;form class=&quot;panel&quot;&gt;&lt;div class=&quot;grid&quot;&gt;&lt;/div&gt;&lt;div class=&quot;row&quot;&gt;&lt;button class=&quot;primary&quot;&gt;Run&lt;/button&gt;&lt;/div&gt;&lt;/form&gt;&#x27;);
+  tool.params.forEach(p =&gt; form.querySelector(&#x27;.grid&#x27;).append(field(p)));
+  let shown;
+  const redraw = () =&gt; {
+    listBox.replaceChildren(fileList(files, redraw, tool.input?.multiple));
+    if (tool.input?.preview &amp;&amp; shown !== files[0]) { shown = files[0]; previewBox.replaceChildren(...(shown ? [sourcePreview(shown, tool.input.preview, form)] : [])); }
+  };
+  if (tool.input) main.append(dropzone(tool.input.accept, tool.input.multiple, f =&gt; { if (tool.input.multiple) files.push(...f); else files.splice(0, 1, ...f); redraw(); }), listBox);
+  main.append(previewBox, form, job.el);
+  redraw();
+  form.onsubmit = e =&gt; {
+    e.preventDefault();
+    job.job(async ctx =&gt; {
+      if (tool.input &amp;&amp; files.length &lt; (tool.input.min || 1)) throw new Error(tool.input.min ? `Add at least ${tool.input.min} files.` : &#x27;Choose a file first.&#x27;);
+      return tool.run(files, readParams(tool, form), ctx);
+    });
+  };
+}
+
+// ---------- agent ----------
+const draft = {files: [], text: &#x27;&#x27;};
+async function execute(steps, files, ctx) {
+  let current = files, produced = [];
+  for (const [i, s] of steps.entries()) {
+    const tool = byId[s.tool], params = {...s.params};
+    let inputs = tool.input === null ? [] : current;
+    // companion files (music, overlay image) come from the attachments
+    for (const q of tool.params.filter(q =&gt; q.type === &#x27;file&#x27;)) {
+      const want = q.id === &#x27;audio&#x27; ? &#x27;audio&#x27; : &#x27;image&#x27;, f = files.find(x =&gt; kind(x) === want);
+      if (!f) throw new Error(`Attach the ${want} file to use as well.`);
+      params[q.id] = f;
+    }
+    if (tool.input) {
+      const accepts = {&#x27;video-&#x27;: [&#x27;video&#x27;], &#x27;audio-convert&#x27;: [&#x27;audio&#x27;, &#x27;video&#x27;], &#x27;audio-&#x27;: [&#x27;audio&#x27;, &#x27;video&#x27;], &#x27;pdf-&#x27;: [&#x27;pdf&#x27;], &#x27;jpg-to&#x27;: [&#x27;image&#x27;], &#x27;image-&#x27;: [&#x27;image&#x27;]};
+      const key = Object.keys(accepts).find(k =&gt; tool.id.startsWith(k));
+      if (key) inputs = inputs.filter(f =&gt; accepts[key].includes(kind(f)));
+      if (inputs.length &lt; (tool.input.min || 1)) throw new Error(`${tool.name} needs ${tool.input.min || &#x27;a&#x27;} matching file${tool.input.min ? &#x27;s&#x27; : &#x27;&#x27;}.`);
+    }
+    const stepCtx = {...ctx, status: m =&gt; ctx.status(`Step ${i + 1}/${steps.length}: ${m}`), progress: p =&gt; ctx.progress((i + p) / steps.length)};
+    ctx.status(`Step ${i + 1}/${steps.length}: ${tool.name}`);
+    produced = await tool.run(inputs, readParams(tool, null, params), stepCtx);
+    current = produced.map(asFile);
+  }
+  return produced;
+}
+function agentPanel() {
+  const el = h(`&lt;section class=&quot;agent&quot;&gt;&lt;h1&gt;Say what you want done&lt;/h1&gt;
+    &lt;p&gt;Attach files and type a request. It runs on this device: nothing is uploaded.&lt;/p&gt;
+    &lt;div class=&quot;drop-slot&quot;&gt;&lt;/div&gt;&lt;div class=&quot;list-slot&quot;&gt;&lt;/div&gt;
+    &lt;form class=&quot;command&quot;&gt;&lt;input aria-label=&quot;Request&quot; placeholder=&quot;e.g. trim 0:05 to 0:20, then convert to gif&quot; autocomplete=&quot;off&quot;&gt;&lt;button class=&quot;primary&quot;&gt;Plan&lt;/button&gt;&lt;/form&gt;
+    &lt;div class=&quot;examples&quot;&gt;&lt;/div&gt;&lt;div class=&quot;plan&quot;&gt;&lt;/div&gt;&lt;/section&gt;`);
+  const $ = s =&gt; el.querySelector(s), input = $(&#x27;input&#x27;), job = jobArea();
+  const redraw = () =&gt; $(&#x27;.list-slot&#x27;).replaceChildren(fileList(draft.files, redraw, true));
+  $(&#x27;.drop-slot&#x27;).append(dropzone(&#x27;&#x27;, true, f =&gt; { draft.files.push(...f); $(&#x27;.plan&#x27;).replaceChildren(); redraw(); }));
+  for (const ex of [&#x27;trim 0:05 to 0:20 and make it a gif&#x27;, &#x27;merge these and compress&#x27;, &#x27;convert to mp3 then boost volume 150%&#x27;, &#x27;extract pages 1-3&#x27;, &#x27;say Hello from my browser&#x27;])
+    { const b = h(&#x27;&lt;button type=&quot;button&quot; class=&quot;chip&quot;&gt;&lt;/button&gt;&#x27;); b.textContent = ex; b.onclick = () =&gt; { input.value = ex; input.focus(); }; $(&#x27;.examples&#x27;).append(b); }
+  input.value = draft.text; input.oninput = () =&gt; { draft.text = input.value; $(&#x27;.plan&#x27;).replaceChildren(); };
+  $(&#x27;form&#x27;).onsubmit = e =&gt; {
+    e.preventDefault();
+    const box = $(&#x27;.plan&#x27;); box.replaceChildren();
+    try {
+      const files = [...draft.files], steps = plan(input.value, files);
+      if (steps[0].open) { location.hash = &#x27;#/&#x27; + steps[0].open; return; }
+      const ol = h(&#x27;&lt;ol&gt;&lt;/ol&gt;&#x27;);
+      for (const s of steps) {
+        const li = h(&#x27;&lt;li&gt;&lt;a&gt;&lt;/a&gt;&lt;span class=&quot;muted&quot;&gt;&lt;/span&gt;&lt;/li&gt;&#x27;);
+        li.querySelector(&#x27;a&#x27;).textContent = byId[s.tool].name; li.querySelector(&#x27;a&#x27;).href = &#x27;#/&#x27; + s.tool;
+        li.querySelector(&#x27;span&#x27;).textContent = Object.entries(s.params).filter(([, v]) =&gt; v !== &#x27;&#x27; &amp;&amp; v != null).map(([k, v]) =&gt; ` ${k}: ${k === &#x27;password&#x27; ? &#x27;••••&#x27; : v}`).join(&#x27;,&#x27;);
+        ol.append(li);
+      }
+      const go = h(&#x27;&lt;button class=&quot;primary&quot;&gt;Run plan&lt;/button&gt;&#x27;);
+      go.onclick = () =&gt; job.job(ctx =&gt; execute(steps, files, ctx));
+      box.append(h(&#x27;&lt;h2&gt;Plan&lt;/h2&gt;&#x27;), ol, go);
+    } catch (err) { box.append(h(`&lt;div class=&quot;error&quot; role=&quot;alert&quot;&gt;${escapeHtml(err.message)}&lt;/div&gt;`)); }
+  };
+  redraw();
+  el.append(job.el);
+  return el;
+}
+
+function home() {
+  main.append(agentPanel());
+  const search = h(&#x27;&lt;input type=&quot;search&quot; class=&quot;search&quot; aria-label=&quot;Search tools&quot; placeholder=&quot;Search all tools&quot;&gt;&#x27;), grid = h(&#x27;&lt;div&gt;&lt;/div&gt;&#x27;);
+  const draw = () =&gt; {
+    const q = search.value.toLowerCase();
+    grid.replaceChildren(...[&#x27;Video&#x27;, &#x27;Audio&#x27;, &#x27;PDF&#x27;, &#x27;Convert&#x27;].flatMap(cat =&gt; {
+      const list = tools.filter(t =&gt; t.cat === cat &amp;&amp; (t.name + &#x27; &#x27; + t.desc).toLowerCase().includes(q));
+      if (!list.length) return [];
+      const s = h(`&lt;section class=&quot;cat&quot; data-cat=&quot;${cat}&quot;&gt;&lt;h2&gt;${cat === &#x27;Convert&#x27; ? &#x27;Converters&#x27; : cat}&lt;/h2&gt;&lt;div class=&quot;cards&quot;&gt;&lt;/div&gt;&lt;/section&gt;`);
+      list.forEach(t =&gt; s.lastChild.append(h(`&lt;a class=&quot;card&quot; href=&quot;#/${t.id}&quot;&gt;&lt;strong&gt;${t.name}&lt;/strong&gt;&lt;span&gt;${t.desc}&lt;/span&gt;&lt;/a&gt;`)));
+      return [s];
+    }));
+  };
+  search.oninput = draw; main.append(search, grid); draw();
+}
+function route() {
+  cleanup.forEach(f =&gt; f()); cleanup = [];
+  main.replaceChildren(); window.scrollTo(0, 0);
+  const tool = byId[location.hash.slice(2)];
+  document.title = tool ? `${tool.name} · Toolbench` : &#x27;Toolbench: private media and document tools&#x27;;
+  tool ? toolPage(tool) : home();
+}
+addEventListener(&#x27;hashchange&#x27;, route);
+addEventListener(&#x27;dragover&#x27;, e =&gt; e.preventDefault());
+addEventListener(&#x27;drop&#x27;, e =&gt; e.preventDefault());
+route();
+
+// ---------- offline ----------
+const badge = document.querySelector(&#x27;#offline&#x27;);
+if (&#x27;serviceWorker&#x27; in navigator &amp;&amp; location.protocol !== &#x27;file:&#x27;) {
+  navigator.serviceWorker.register(&#x27;sw.js&#x27;);
+  navigator.serviceWorker.addEventListener(&#x27;message&#x27;, e =&gt; {
+    const {done, total, failed} = e.data;
+    badge.textContent = failed ? &#x27;Offline copy incomplete; reload while online&#x27; : done &lt; total ? `Saving for offline ${Math.round(done / total * 100)}%` : &#x27;Ready to work offline&#x27;;
+  });
+  navigator.serviceWorker.ready.then(r =&gt; r.active.postMessage(&#x27;status&#x27;));
+}
+</code></pre></details><details><summary>public/js/agent.js</summary><pre><code>// Offline command agent: turns a plain-English request into a chain of tool runs.
+// It is a rule-based parser, not a language model, so nothing is sent anywhere.
+import {ext, parseTime} from &#x27;./core.js&#x27;;
+
+export const kind = f =&gt; {
+  const e = ext(f.name);
+  if (f.type?.startsWith(&#x27;video/&#x27;) || [&#x27;mp4&#x27;, &#x27;webm&#x27;, &#x27;mkv&#x27;, &#x27;mov&#x27;, &#x27;avi&#x27;, &#x27;flv&#x27;, &#x27;3gp&#x27;, &#x27;mpg&#x27;, &#x27;mpeg&#x27;, &#x27;wmv&#x27;, &#x27;m4v&#x27;].includes(e)) return &#x27;video&#x27;;
+  if (f.type?.startsWith(&#x27;audio/&#x27;) || [&#x27;mp3&#x27;, &#x27;wav&#x27;, &#x27;m4a&#x27;, &#x27;m4r&#x27;, &#x27;flac&#x27;, &#x27;ogg&#x27;, &#x27;opus&#x27;, &#x27;aac&#x27;, &#x27;amr&#x27;, &#x27;wma&#x27;].includes(e)) return &#x27;audio&#x27;;
+  if (f.type?.startsWith(&#x27;image/&#x27;) || [&#x27;png&#x27;, &#x27;jpg&#x27;, &#x27;jpeg&#x27;, &#x27;webp&#x27;, &#x27;gif&#x27;, &#x27;bmp&#x27;, &#x27;tiff&#x27;, &#x27;svg&#x27;, &#x27;ico&#x27;, &#x27;heic&#x27;, &#x27;heif&#x27;].includes(e)) return &#x27;image&#x27;;
+  if (e === &#x27;pdf&#x27;) return &#x27;pdf&#x27;;
+  if ([&#x27;docx&#x27;, &#x27;html&#x27;, &#x27;htm&#x27;, &#x27;md&#x27;, &#x27;txt&#x27;].includes(e)) return &#x27;doc&#x27;;
+  if ([&#x27;xlsx&#x27;, &#x27;xls&#x27;, &#x27;csv&#x27;, &#x27;ods&#x27;].includes(e)) return &#x27;sheet&#x27;;
+  if (e === &#x27;pptx&#x27;) return &#x27;slides&#x27;;
+  if ([&#x27;epub&#x27;, &#x27;fb2&#x27;].includes(e)) return &#x27;ebook&#x27;;
+  if ([&#x27;ttf&#x27;, &#x27;otf&#x27;, &#x27;woff&#x27;, &#x27;woff2&#x27;].includes(e)) return &#x27;font&#x27;;
+  if ([&#x27;zip&#x27;, &#x27;rar&#x27;, &#x27;7z&#x27;, &#x27;tar&#x27;, &#x27;gz&#x27;, &#x27;tgz&#x27;, &#x27;bz2&#x27;, &#x27;xz&#x27;].includes(e)) return &#x27;archive&#x27;;
+  return &#x27;other&#x27;;
+};
+
+const T = String.raw`(\d+(?::\d{1,2}){1,2}(?:\.\d+)?|\d+(?:\.\d+)?)\s*(?:s|sec|secs|seconds?)?`;
+const range = s =&gt; {
+  let m = s.match(new RegExp(`(?:from\\s+|between\\s+)?${T}\\s*(?:to|-|–|and|until)\\s*${T}`));
+  if (m) return {start: m[1], end: m[2]};
+  if ((m = s.match(new RegExp(`first\\s+${T}`)))) return {end: m[1]};
+  if ((m = s.match(new RegExp(`(?:from|after)\\s+${T}`)))) return {start: m[1]};
+  if ((m = s.match(new RegExp(`(?:to|until)\\s+${T}`)))) return {end: m[1]};
+  return {};
+};
+const number = (s, re) =&gt; { const m = s.match(re); return m ? +m[1] : null; };
+const percent = (s, def) =&gt; number(s, /(\d+)\s*(?:%|percent)/) ?? def;
+const FORMATS = &#x27;mp4|webm|mkv|mov|avi|flv|3gp|mpg|gif|mp3|wav|m4a|m4r|flac|ogg|opus|mp2|png|jpe?g|webp|bmp|tiff|ico|pdf|docx|word|excel|xlsx|html|markdown|md|txt|epub|woff2|woff|ttf|otf|zip|tar\\.gz|tar&#x27;;
+const target = s =&gt; { const m = s.match(new RegExp(`(?:\\bto|\\binto|\\bas|\\bmake it|\\bmake a|\\bmake an|\\bconvert|\\bsave)\\s+(?:a\\s+|an\\s+)?\\.?(${FORMATS})\\b`)) || s.match(new RegExp(`^\\s*\\.?(${FORMATS})\\s*$`)); return m &amp;&amp; ({jpeg: &#x27;jpg&#x27;, word: &#x27;docx&#x27;, excel: &#x27;xlsx&#x27;, markdown: &#x27;md&#x27;}[m[1]] || m[1]); };
+
+function convertStep(fmt, k) {
+  const step = (tool, params = {}, outKind) =&gt; ({tool, params, outKind});
+  const audio = [&#x27;mp3&#x27;, &#x27;wav&#x27;, &#x27;m4a&#x27;, &#x27;m4r&#x27;, &#x27;flac&#x27;, &#x27;ogg&#x27;, &#x27;opus&#x27;, &#x27;mp2&#x27;], video = [&#x27;mp4&#x27;, &#x27;webm&#x27;, &#x27;mkv&#x27;, &#x27;mov&#x27;, &#x27;avi&#x27;, &#x27;flv&#x27;, &#x27;3gp&#x27;, &#x27;mpg&#x27;, &#x27;gif&#x27;], image = [&#x27;png&#x27;, &#x27;jpg&#x27;, &#x27;webp&#x27;, &#x27;bmp&#x27;, &#x27;tiff&#x27;, &#x27;ico&#x27;, &#x27;gif&#x27;];
+  if (k === &#x27;video&#x27; &amp;&amp; video.includes(fmt)) return step(&#x27;video-convert&#x27;, {format: fmt}, fmt === &#x27;gif&#x27; ? &#x27;image&#x27; : &#x27;video&#x27;);
+  if ((k === &#x27;video&#x27; || k === &#x27;audio&#x27;) &amp;&amp; audio.includes(fmt)) return step(&#x27;audio-convert&#x27;, {format: fmt}, &#x27;audio&#x27;);
+  if (k === &#x27;image&#x27; &amp;&amp; fmt === &#x27;pdf&#x27;) return step(&#x27;jpg-to-pdf&#x27;, {}, &#x27;pdf&#x27;);
+  if (k === &#x27;image&#x27; &amp;&amp; image.includes(fmt)) return step(&#x27;image-convert&#x27;, {format: fmt}, &#x27;image&#x27;);
+  if (k === &#x27;pdf&#x27;) { const t = {jpg: &#x27;pdf-to-jpg&#x27;, png: &#x27;pdf-to-png&#x27;, docx: &#x27;pdf-to-word&#x27;, xlsx: &#x27;pdf-to-excel&#x27;, html: &#x27;pdf-to-html&#x27;}[fmt]; if (t) return step(t, {}, {jpg: &#x27;image&#x27;, png: &#x27;image&#x27;, docx: &#x27;doc&#x27;, xlsx: &#x27;sheet&#x27;, html: &#x27;doc&#x27;}[fmt]); }
+  if (k === &#x27;slides&#x27; &amp;&amp; fmt === &#x27;pdf&#x27;) return step(&#x27;ppt-to-pdf&#x27;, {}, &#x27;pdf&#x27;);
+  if (k === &#x27;sheet&#x27; &amp;&amp; fmt === &#x27;pdf&#x27;) return step(&#x27;excel-to-pdf&#x27;, {}, &#x27;pdf&#x27;);
+  if ((k === &#x27;ebook&#x27; || k === &#x27;doc&#x27;) &amp;&amp; fmt === &#x27;epub&#x27;) return step(&#x27;ebook-convert&#x27;, {format: &#x27;epub&#x27;}, &#x27;ebook&#x27;);
+  if (k === &#x27;ebook&#x27; &amp;&amp; [&#x27;pdf&#x27;, &#x27;html&#x27;, &#x27;txt&#x27;].includes(fmt)) return step(&#x27;ebook-convert&#x27;, {format: fmt}, fmt === &#x27;pdf&#x27; ? &#x27;pdf&#x27; : &#x27;doc&#x27;);
+  if ((k === &#x27;doc&#x27; || k === &#x27;sheet&#x27;) &amp;&amp; [&#x27;pdf&#x27;, &#x27;docx&#x27;, &#x27;html&#x27;, &#x27;md&#x27;, &#x27;txt&#x27;].includes(fmt)) return step(&#x27;document-convert&#x27;, {format: fmt}, fmt === &#x27;pdf&#x27; ? &#x27;pdf&#x27; : &#x27;doc&#x27;);
+  if (k === &#x27;font&#x27; &amp;&amp; [&#x27;woff&#x27;, &#x27;woff2&#x27;, &#x27;ttf&#x27;, &#x27;otf&#x27;].includes(fmt)) return step(&#x27;font-convert&#x27;, {format: fmt.startsWith(&#x27;woff&#x27;) ? fmt : &#x27;ttf/otf&#x27;}, &#x27;font&#x27;);
+  if (k === &#x27;archive&#x27; &amp;&amp; [&#x27;zip&#x27;, &#x27;tar&#x27;, &#x27;tar.gz&#x27;].includes(fmt)) return step(&#x27;archive-convert&#x27;, {format: fmt}, &#x27;archive&#x27;);
+  throw new Error(`I can&#x27;t turn a ${k} file into ${fmt}.`);
+}
+
+// returns the steps for one clause, or [] when nothing matches
+function clause(s, k) {
+  const r = [], add = (tool, params = {}, outKind = k) =&gt; r.push({tool, params, outKind});
+  const av = k === &#x27;audio&#x27; ? &#x27;audio&#x27; : &#x27;video&#x27;, has = re =&gt; re.test(s);
+  if (has(/\b(trim|cut|clip|keep|ringtone)\b/) || (has(/\b(remove|delete)\b/) &amp;&amp; has(/\d\s*(to|-|–)\s*\d/) &amp;&amp; k !== &#x27;pdf&#x27;)) {
+    const p = range(s);
+    if (k !== &#x27;pdf&#x27;) {
+      if (has(/\b(remove|delete)\b/) &amp;&amp; k === &#x27;video&#x27;) p.mode = &#x27;remove&#x27;;
+      if (has(/fade ?in/)) p.fadeIn = number(s, /fade ?in\D{0,5}(\d+(?:\.\d+)?)/) ?? 2;
+      if (has(/fade ?out/)) p.fadeOut = number(s, /fade ?out\D{0,5}(\d+(?:\.\d+)?)/) ?? 2;
+      if (has(/ringtone/)) { p.format = &#x27;m4r&#x27;; p.start ||= &#x27;0&#x27;; p.end ||= String(parseTime(p.start) + 30); add(&#x27;audio-trim&#x27;, p, &#x27;audio&#x27;); }
+      else add(av + &#x27;-trim&#x27;, p);
+    }
+  }
+  if (has(/\b(merge|join|combine|concat|concatenate|stitch)\b/)) add(k === &#x27;pdf&#x27; ? &#x27;pdf-merge&#x27; : k === &#x27;audio&#x27; ? &#x27;audio-join&#x27; : &#x27;video-merge&#x27;, k === &#x27;audio&#x27; &amp;&amp; has(/cross ?fade|\bfade/) ? {crossfade: number(s, /fade\D{0,6}(\d+(?:\.\d+)?)/) ?? 2} : {});
+  if (k === &#x27;pdf&#x27;) {
+    if (has(/\b(split|extract pages?|keep pages?)\b/) || has(/\bextract\b.*\bpages?\b/)) { const m = s.match(/pages?\s+([\d\s,\-]+(?:end)?)/); add(&#x27;pdf-split&#x27;, m ? {pages: m[1].trim().replace(/\s*,\s*$/, &#x27;&#x27;), mode: &#x27;extract pages&#x27;} : {mode: &#x27;one file per page&#x27;}); }
+    if (has(/\bcompress|\bsmaller\b|reduce.*size|\bshrink\b/)) add(&#x27;pdf-compress&#x27;, has(/strong|max|aggressive/) ? {level: &#x27;strong (pages become images)&#x27;} : {});
+    if (has(/\b(unlock|decrypt)\b|remove.*password/)) add(&#x27;pdf-unlock&#x27;, {password: s.raw?.match(/password\s*(?:is\s*)?[:=]?\s*(\S+)/i)?.[1] || &#x27;&#x27;});
+    else if (has(/\b(protect|encrypt|lock)\b|add.*password/)) add(&#x27;pdf-protect&#x27;, {password: s.raw?.match(/password\s*(?:is\s*)?[:=]?\s*(\S+)/i)?.[1] || &#x27;&#x27;});
+    if (has(/page numbers?|number the pages/)) add(&#x27;pdf-page-numbers&#x27;);
+  }
+  if (has(/\brotate|\bturn\b.*\b(degrees|clockwise|left|right)\b/)) { let a = number(s, /(-?\d+)\s*(?:°|deg)/) ?? number(s, /rotate\D{0,12}(-?\d+)/) ?? 90; if (has(/counter|anti|\bleft\b/) &amp;&amp; a &gt; 0) a = 360 - a;
+    k === &#x27;pdf&#x27; ? add(&#x27;pdf-rotate&#x27;, {angle: String(((a % 360) + 360) % 360)}) : add(&#x27;video-rotate&#x27;, {angle: a}); }
+  if (has(/\b(flip|mirror)\b/)) add(&#x27;video-flip&#x27;, {direction: has(/vertical|upside/) ? &#x27;vertical&#x27; : &#x27;horizontal&#x27;});
+  if (has(/\breverse|backwards?/)) add(&#x27;audio-reverse&#x27;, {}, &#x27;audio&#x27;);
+  if (has(/\b(mute|remove (the )?(audio|sound))\b/) &amp;&amp; k === &#x27;video&#x27;) add(&#x27;video-volume&#x27;, {volume: 0});
+  else if (has(/\b(volume|louder|quieter|boost)\b/) &amp;&amp; !has(/add .*(music|audio)/)) add(av + &#x27;-volume&#x27;, {volume: percent(s, has(/quieter|lower|reduce|down|decrease/) ? 50 : 150)});
+  if (has(/normali[sz]e/)) add(&#x27;audio-volume&#x27;, {normalize: true}, &#x27;audio&#x27;);
+  if (has(/\b(speed|faster|slower|slow ?motion|slow down|speed up)\b|\d(\.\d+)?x\b/)) { let x = number(s, /(\d+(?:\.\d+)?)\s*(?:x\b|×|times)/) ?? number(s, /speed\D{0,10}(\d+(?:\.\d+)?)/);
+    const slow = has(/slow/); x = x ?? (slow ? 0.5 : 2); if (slow &amp;&amp; x &gt; 1) x = 1 / x; add(av + &#x27;-speed&#x27;, {speed: Math.round(x * 100) / 100}); }
+  if (has(/\bpitch|semitones?/)) { let n = number(s, /([+-]?\d+)\s*semi/) ?? number(s, /pitch\D{0,12}([+-]?\d+)/) ?? 2; if (has(/lower|down|deeper/) &amp;&amp; n &gt; 0) n = -n; add(&#x27;audio-pitch&#x27;, {semitones: n}, &#x27;audio&#x27;); }
+  if (has(/\bbass|treble|equali[sz]/)) { const g = has(/less|reduce|cut|lower/) ? -6 : 6; add(&#x27;audio-equalizer&#x27;, has(/treble/) ? {b4000: g, b8000: g, b16000: g} : {b31: g, b62: g, b125: g}, &#x27;audio&#x27;); }
+  if (has(/\bremove (the )?(vocals?|voice)\b|karaoke/)) add(&#x27;audio-convert&#x27;, {novoice: true, format: &#x27;mp3&#x27;}, &#x27;audio&#x27;);
+  if (has(/\bloop|\brepeat/)) add(&#x27;video-loop&#x27;, {times: number(s, /(\d+)\s*(?:times|x)/) ?? 3});
+  if (has(/stabili[sz]e|shaky/)) add(&#x27;video-stabilize&#x27;);
+  if (has(/\bcrop|\bsquare\b|\bvertical video|for (tiktok|reels|shorts)/) &amp;&amp; k === &#x27;video&#x27;) { const a = s.match(/\b(1:1|16:9|9:16|4:5|4:3)\b/)?.[1] || (has(/square/) ? &#x27;1:1&#x27; : has(/tiktok|reels|shorts|vertical/) ? &#x27;9:16&#x27; : null); add(&#x27;video-crop&#x27;, a ? {aspect: a} : {}); }
+  if (has(/\bresize|\bscale\b|\b\d{3,4}p\b|\d{2,4}\s*x\s*\d{2,4}/)) {
+    const d = s.match(/(\d{2,4})\s*x\s*(\d{2,4})/), q = s.match(/\b(\d{3,4})p\b/), w = number(s, /width\D{0,5}(\d+)/) ?? number(s, /(\d{2,4})\s*(?:px|pixels?)?\s*wide/);
+    if (k === &#x27;image&#x27;) add(&#x27;image-convert&#x27;, {width: d ? +d[1] : w ?? 800, format: &#x27;png&#x27;});
+    else if (k === &#x27;video&#x27;) add(&#x27;video-resize&#x27;, d ? {width: +d[1], height: +d[2]} : q ? {width: 0, height: +q[1]} : {width: w ?? 1280, height: 0});
+  }
+  if (k === &#x27;video&#x27; &amp;&amp; has(/\b(add|put|overlay)\b.*\b(text|caption|title|subtitle)\b/)) add(&#x27;video-add-text&#x27;, {text: s.raw?.match(/[&quot;“&#x27;‘](.+?)[&quot;”&#x27;’]/)?.[1] || s.raw?.match(/(?:text|caption|title)\s*:?\s*(.+)$/i)?.[1] || &#x27;Caption&#x27;, position: has(/top/) ? &#x27;top&#x27; : has(/cent(er|re)|middle/) ? &#x27;center&#x27; : &#x27;bottom&#x27;});
+  else if (k === &#x27;video&#x27; &amp;&amp; has(/\b(add|put|mix|overlay)\b.*\b(music|audio|song|soundtrack)\b/)) add(&#x27;video-add-audio&#x27;, {mode: has(/replace/) ? &#x27;replace&#x27; : &#x27;mix&#x27;});
+  else if (k === &#x27;video&#x27; &amp;&amp; has(/\b(add|put|overlay)\b.*\b(image|logo|watermark|picture)\b/)) add(&#x27;video-add-image&#x27;);
+  if (has(/extract (the )?(audio|sound|music)/)) add(&#x27;audio-convert&#x27;, {format: target(s) || &#x27;mp3&#x27;}, &#x27;audio&#x27;);
+  if (k === &#x27;archive&#x27; &amp;&amp; has(/\b(extract|unzip|unpack|unrar|open)\b/)) add(&#x27;archive-extract&#x27;, {}, &#x27;other&#x27;);
+  const fmt = target(s);
+  if (fmt &amp;&amp; !r.some(x =&gt; x.params.format === fmt)) {
+    const last = r.at(-1)?.outKind ?? k;
+    if (r.length === 1 &amp;&amp; r[0].tool === &#x27;audio-trim&#x27;) r[0].params.format = fmt;
+    else r.push(convertStep(fmt, last));
+  } else if (!r.length &amp;&amp; has(/\bcompress|smaller|reduce.*size/)) {
+    if (k === &#x27;video&#x27;) add(&#x27;video-convert&#x27;, {format: &#x27;mp4&#x27;, quality: &#x27;lower&#x27;});
+    else if (k === &#x27;audio&#x27;) add(&#x27;audio-convert&#x27;, {format: &#x27;mp3&#x27;, bitrate: &#x27;128&#x27;});
+    else if (k === &#x27;image&#x27;) add(&#x27;image-convert&#x27;, {format: &#x27;jpg&#x27;, quality: 70});
+  }
+  return r;
+}
+
+export function plan(command, files) {
+  const say = command.match(/^\s*(?:please\s+)?(?:say|speak|read(?: out)?(?: aloud)?|text to speech)\s*:?\s+[&quot;“]?([\s\S]+?)[&quot;”]?\s*$/i);
+  if (say) return [{tool: &#x27;text-to-speech&#x27;, params: {text: say[1]}, outKind: &#x27;audio&#x27;}];
+  if (/\brecord\b/i.test(command)) return [{open: /screen/i.test(command) ? &#x27;screen-recorder&#x27; : /web ?cam|camera|video/i.test(command) ? &#x27;video-recorder&#x27; : &#x27;voice-recorder&#x27;}];
+  if (!files.length) throw new Error(&#x27;Attach the file(s) first, then tell me what to do.&#x27;);
+  const kinds = files.map(kind), main = [&#x27;video&#x27;, &#x27;audio&#x27;, &#x27;pdf&#x27;, &#x27;slides&#x27;, &#x27;sheet&#x27;, &#x27;ebook&#x27;, &#x27;doc&#x27;, &#x27;font&#x27;, &#x27;archive&#x27;, &#x27;image&#x27;].find(k =&gt; kinds.includes(k));
+  if (!main) throw new Error(&#x27;I don\&#x27;t recognise that file type.&#x27;);
+  // Split into clauses, but never inside quotes (captions may contain &quot;and&quot;/&quot;then&quot;).
+  const quotes = [];
+  const masked = command.replace(/([&quot;“])(.*?)([&quot;”])|(?&lt;![a-z])&#x27;(.*?)&#x27;(?![a-z])/gi, m =&gt; `&quot;q${quotes.push(m) - 1}&quot;`);
+  const parts = masked.split(/\s*(?:;|,?\s+and then\s+|,?\s+then\s+|,\s+(?=[a-z])|\s+and\s+(?=(?:trim|cut|clip|rotate|flip|mirror|convert|compress|merge|join|make|save|add|remove|mute|reverse|speed|slow|crop|resize|loop|split|protect|number|extract|stabili|boost|normali|change|turn)\b)|\.\s+(?=[a-z]))\s*/i).filter(Boolean);
+  const steps = []; let k = main;
+  for (const part of parts) {
+    const raw = part.replace(/&quot;q(\d+)&quot;/g, (_, i) =&gt; quotes[+i]);
+    const s = new String(part.toLowerCase().replace(/&quot;q\d+&quot;/g, &#x27; &#x27;)); s.raw = raw;
+    const got = clause(s, k);
+    if (!got.length) throw new Error(`I didn&#x27;t understand &quot;${raw}&quot;. Try words like trim, merge, convert to mp3, compress, rotate, split, extract.`);
+    for (const g of got) { steps.push({...g, label: raw}); k = g.outKind; }
+  }
+  return steps;
+}
+</code></pre></details><details><summary>public/js/media.js</summary><pre><code>// Video and audio tools, all driven by ffmpeg.wasm.
+import {baseName, ext, out, parseTime, canvasBlob, loadImage} from &#x27;./core.js&#x27;;
+import {engine, write, remove, probe, run} from &#x27;./ffmpeg.js&#x27;;
+
+const VIDEO = &#x27;video/*,.mkv,.mov,.avi,.flv,.wmv,.3gp,.mpeg,.mpg,.ts,.m4v&#x27;;
+const AUDIO = &#x27;audio/*,video/*,.flac,.m4a,.ogg,.opus,.amr,.aiff,.wma,.mkv&#x27;;
+const even = n =&gt; Math.max(2, Math.round(n / 2) * 2);
+const EVEN = &#x27;scale=trunc(iw/2)*2:trunc(ih/2)*2&#x27;;
+
+export const VFMT = [&#x27;mp4&#x27;, &#x27;webm&#x27;, &#x27;mkv&#x27;, &#x27;mov&#x27;, &#x27;avi&#x27;, &#x27;flv&#x27;, &#x27;3gp&#x27;, &#x27;mpg&#x27;, &#x27;gif&#x27;];
+export const AFMT = [&#x27;mp3&#x27;, &#x27;wav&#x27;, &#x27;m4a&#x27;, &#x27;flac&#x27;, &#x27;ogg&#x27;, &#x27;opus&#x27;, &#x27;m4r&#x27;, &#x27;mp2&#x27;];
+export function vcodec(f, crf = 23) {
+  if (f === &#x27;gif&#x27;) return [];
+  if (f === &#x27;webm&#x27;) return [&#x27;-c:v&#x27;, &#x27;libvpx&#x27;, &#x27;-b:v&#x27;, &#x27;2M&#x27;, &#x27;-crf&#x27;, String(crf), &#x27;-deadline&#x27;, &#x27;realtime&#x27;, &#x27;-cpu-used&#x27;, &#x27;8&#x27;, &#x27;-c:a&#x27;, &#x27;libvorbis&#x27;];
+  if (f === &#x27;avi&#x27;) return [&#x27;-c:v&#x27;, &#x27;mpeg4&#x27;, &#x27;-q:v&#x27;, String(Math.max(2, Math.round(crf / 5))), &#x27;-c:a&#x27;, &#x27;libmp3lame&#x27;];
+  if (f === &#x27;flv&#x27;) return [&#x27;-c:v&#x27;, &#x27;flv&#x27;, &#x27;-q:v&#x27;, String(Math.max(2, Math.round(crf / 5))), &#x27;-c:a&#x27;, &#x27;libmp3lame&#x27;, &#x27;-ar&#x27;, &#x27;44100&#x27;];
+  if (f === &#x27;3gp&#x27;) return [&#x27;-c:v&#x27;, &#x27;mpeg4&#x27;, &#x27;-q:v&#x27;, &#x27;5&#x27;, &#x27;-c:a&#x27;, &#x27;aac&#x27;, &#x27;-ar&#x27;, &#x27;44100&#x27;];
+  if (f === &#x27;mpg&#x27;) return [&#x27;-c:v&#x27;, &#x27;mpeg2video&#x27;, &#x27;-q:v&#x27;, &#x27;4&#x27;, &#x27;-c:a&#x27;, &#x27;mp2&#x27;, &#x27;-r&#x27;, &#x27;30&#x27;, &#x27;-ar&#x27;, &#x27;44100&#x27;];
+  return [&#x27;-c:v&#x27;, &#x27;libx264&#x27;, &#x27;-preset&#x27;, &#x27;ultrafast&#x27;, &#x27;-crf&#x27;, String(crf), &#x27;-pix_fmt&#x27;, &#x27;yuv420p&#x27;, &#x27;-c:a&#x27;, &#x27;aac&#x27;];
+}
+export function acodec(f, kbps) {
+  const b = kbps ? [&#x27;-b:a&#x27;, kbps + &#x27;k&#x27;] : [];
+  return ({mp3: [&#x27;-c:a&#x27;, &#x27;libmp3lame&#x27;, ...(b.length ? b : [&#x27;-q:a&#x27;, &#x27;2&#x27;])], wav: [&#x27;-c:a&#x27;, &#x27;pcm_s16le&#x27;], m4a: [&#x27;-c:a&#x27;, &#x27;aac&#x27;, ...b], m4r: [&#x27;-c:a&#x27;, &#x27;aac&#x27;, ...b, &#x27;-f&#x27;, &#x27;ipod&#x27;],
+    flac: [&#x27;-c:a&#x27;, &#x27;flac&#x27;], ogg: [&#x27;-c:a&#x27;, &#x27;libvorbis&#x27;, ...b], opus: [&#x27;-c:a&#x27;, &#x27;libopus&#x27;, ...b, &#x27;-ar&#x27;, &#x27;48000&#x27;], mp2: [&#x27;-c:a&#x27;, &#x27;mp2&#x27;, ...b]})[f];
+}
+// keep the input container when we can write it, otherwise fall back
+const keepV = f =&gt; [&#x27;mp4&#x27;, &#x27;webm&#x27;, &#x27;mkv&#x27;, &#x27;mov&#x27;, &#x27;avi&#x27;].includes(ext(f.name)) ? ext(f.name) : &#x27;mp4&#x27;;
+const keepA = f =&gt; AFMT.includes(ext(f.name)) ? ext(f.name) : &#x27;mp3&#x27;;
+const atempo = x =&gt; { const a = []; while (x &gt; 2) { a.push(2); x /= 2; } while (x &lt; 0.5) { a.push(0.5); x /= 0.5; } a.push(x); return a.map(v =&gt; &#x27;atempo=&#x27; + v.toFixed(5)).join(&#x27;,&#x27;); };
+
+async function withInput(file, fn) {
+  const name = await write(file);
+  try { return await fn(name, await probe(name)); } finally { await remove(name); }
+}
+// one video in, one video out, with optional video/audio filters
+async function vf(file, ctx, {v, a, suffix, pre = [], post = [], fmt}) {
+  return withInput(file, async (i, info) =&gt; {
+    if (!info.video) throw new Error(&#x27;That file has no video track.&#x27;);
+    const f = fmt || keepV(file), o = &#x27;out.&#x27; + f;
+    const args = [...pre, &#x27;-i&#x27;, i];
+    if (v) args.push(&#x27;-vf&#x27;, typeof v === &#x27;function&#x27; ? v(info) : v);
+    if (a &amp;&amp; info.audio) args.push(&#x27;-af&#x27;, typeof a === &#x27;function&#x27; ? a(info) : a);
+    args.push(...post, ...vcodec(f), o);
+    return [out(`${baseName(file.name)}-${suffix}.${f}`, await run(args, o, ctx))];
+  });
+}
+async function af(file, ctx, {a, suffix, fmt, pre = [], post = [], kbps}) {
+  return withInput(file, async (i, info) =&gt; {
+    if (!info.audio) throw new Error(&#x27;That file has no audio track.&#x27;);
+    const f = fmt || keepA(file), o = &#x27;out.&#x27; + f;
+    const filter = typeof a === &#x27;function&#x27; ? a(info) : a;
+    const args = [...pre, &#x27;-i&#x27;, i, &#x27;-vn&#x27;, ...(filter ? [&#x27;-af&#x27;, filter] : []), ...post, ...acodec(f, kbps), o];
+    return [out(`${baseName(file.name)}-${suffix}.${f}`, await run(args, o, ctx))];
+  });
+}
+const span = p =&gt; {
+  const s = parseTime(p.start) || 0, e = parseTime(p.end);
+  if (e != null &amp;&amp; e &lt;= s) throw new Error(&#x27;End time must be after start time.&#x27;);
+  return {s, e, args: [...(s ? [&#x27;-ss&#x27;, String(s)] : []), ...(e != null ? [&#x27;-t&#x27;, String(e - s)] : [])]};
+};
+
+async function textPng(text, size, color, bg) {
+  const c = document.createElement(&#x27;canvas&#x27;), x = c.getContext(&#x27;2d&#x27;), lines = text.split(&#x27;\n&#x27;), pad = size * 0.3;
+  const font = `600 ${size}px system-ui, sans-serif`; x.font = font;
+  c.width = Math.ceil(Math.max(...lines.map(l =&gt; x.measureText(l).width)) + pad * 2);
+  c.height = Math.ceil(lines.length * size * 1.25 + pad * 2);
+  x.font = font; x.textBaseline = &#x27;top&#x27;;
+  if (bg) { x.fillStyle = &#x27;rgba(0,0,0,.55)&#x27;; x.fillRect(0, 0, c.width, c.height); }
+  x.fillStyle = color;
+  lines.forEach((l, k) =&gt; x.fillText(l, pad, pad + k * size * 1.25));
+  return new File([await canvasBlob(c, &#x27;image/png&#x27;)], &#x27;text.png&#x27;);
+}
+const POS = {&#x27;top-left&#x27;: &#x27;20:20&#x27;, &#x27;top&#x27;: &#x27;(W-w)/2:20&#x27;, &#x27;top-right&#x27;: &#x27;W-w-20:20&#x27;, &#x27;center&#x27;: &#x27;(W-w)/2:(H-h)/2&#x27;, &#x27;bottom-left&#x27;: &#x27;20:H-h-20&#x27;, &#x27;bottom&#x27;: &#x27;(W-w)/2:H-h-20&#x27;, &#x27;bottom-right&#x27;: &#x27;W-w-20:H-h-20&#x27;};
+async function overlay(video, image, p, ctx, suffix, scaleFor) {
+  return withInput(video, async (i, info) =&gt; {
+    if (!info.video) throw new Error(&#x27;That file has no video track.&#x27;);
+    const img = await write(image, &#x27;ov&#x27;), f = keepV(video), o = &#x27;out.&#x27; + f;
+    const s = parseTime(p.start) || 0, e = parseTime(p.end);
+    const en = `:enable=&#x27;between(t,${s},${e ?? 1e7})&#x27;`;
+    const sc = scaleFor ? `[1:v]scale=${even(info.width * scaleFor)}:-1[o];` : &#x27;[1:v]null[o];&#x27;;
+    try {
+      return [out(`${baseName(video.name)}-${suffix}.${f}`, await run([&#x27;-i&#x27;, i, &#x27;-i&#x27;, img, &#x27;-filter_complex&#x27;,
+        `${sc}[0:v][o]overlay=${POS[p.position]}${en},${EVEN}[v]`, &#x27;-map&#x27;, &#x27;[v]&#x27;, &#x27;-map&#x27;, &#x27;0:a?&#x27;, ...vcodec(f), o], o, ctx))];
+    } finally { await remove(img); }
+  });
+}
+
+// Join clips: each is normalised to one size / frame rate / audio layout, then concatenated.
+export async function joinVideos(clips, {width, height, fmt = &#x27;mp4&#x27;, music, musicVolume = 1, bg = &#x27;#000000&#x27;}, ctx) {
+  await engine();
+  const parts = [], names = [];
+  try {
+    let W = width, H = height;
+    for (let k = 0; k &lt; clips.length; k++) {
+      const c = clips[k], i = await write(c.file); names.push(i);
+      const info = await probe(i);
+      if (!info.video) throw new Error(`${c.file.name} has no video track.`);
+      W ||= even(info.width); H ||= even(info.height);
+      const {s, e, args} = span(c), speed = c.speed || 1;
+      const len = ((e ?? info.duration) - s) / speed, o = `part${k}.mp4`;
+      const rot = {90: &#x27;transpose=1,&#x27;, 180: &#x27;hflip,vflip,&#x27;, 270: &#x27;transpose=2,&#x27;}[c.rotate] || &#x27;&#x27;;
+      const v = `${rot}setpts=PTS/${speed},scale=${W}:${H}:force_original_aspect_ratio=decrease,pad=${W}:${H}:-1:-1:color=${bg},setsar=1,fps=30,format=yuv420p`;
+      const a = info.audio ? [&#x27;-map&#x27;, &#x27;0:a:0&#x27;, &#x27;-af&#x27;, atempo(speed) + &#x27;,apad&#x27;] : [&#x27;-map&#x27;, &#x27;1:a&#x27;];
+      ctx.status(`Preparing clip ${k + 1} of ${clips.length}`);
+      await run([...args, &#x27;-i&#x27;, i, &#x27;-f&#x27;, &#x27;lavfi&#x27;, &#x27;-i&#x27;, &#x27;anullsrc=r=44100:cl=stereo&#x27;, &#x27;-map&#x27;, &#x27;0:v:0&#x27;, ...a, &#x27;-vf&#x27;, v, &#x27;-t&#x27;, String(len),
+        &#x27;-c:v&#x27;, &#x27;libx264&#x27;, &#x27;-preset&#x27;, &#x27;ultrafast&#x27;, &#x27;-crf&#x27;, &#x27;22&#x27;, &#x27;-c:a&#x27;, &#x27;aac&#x27;, &#x27;-ar&#x27;, &#x27;44100&#x27;, &#x27;-ac&#x27;, &#x27;2&#x27;, &#x27;-video_track_timescale&#x27;, &#x27;90000&#x27;, o], o, ctx)
+        .then(async d =&gt; (await engine()).writeFile(o, d));
+      parts.push(o);
+    }
+    ctx.status(&#x27;Joining&#x27;);
+    const f = await engine();
+    await f.writeFile(&#x27;list.txt&#x27;, parts.map(p =&gt; `file &#x27;${p}&#x27;`).join(&#x27;\n&#x27;));
+    names.push(&#x27;list.txt&#x27;);
+    let o = &#x27;joined.mp4&#x27;;
+    let data = await run([&#x27;-f&#x27;, &#x27;concat&#x27;, &#x27;-safe&#x27;, &#x27;0&#x27;, &#x27;-i&#x27;, &#x27;list.txt&#x27;, &#x27;-c&#x27;, &#x27;copy&#x27;, o], o, ctx);
+    if (music || fmt !== &#x27;mp4&#x27;) {
+      await f.writeFile(&#x27;base.mp4&#x27;, data); names.push(&#x27;base.mp4&#x27;);
+      const args = [&#x27;-i&#x27;, &#x27;base.mp4&#x27;];
+      if (music) {
+        const m = await write(music, &#x27;mus&#x27;); names.push(m);
+        args.push(&#x27;-stream_loop&#x27;, &#x27;-1&#x27;, &#x27;-i&#x27;, m, &#x27;-filter_complex&#x27;, `[1:a]volume=${musicVolume}[m];[0:a][m]amix=inputs=2:duration=first[a]`, &#x27;-map&#x27;, &#x27;0:v&#x27;, &#x27;-map&#x27;, &#x27;[a]&#x27;);
+      }
+      o = &#x27;final.&#x27; + fmt;
+      data = await run([...args, ...vcodec(fmt), o], o, ctx);
+    }
+    return [out(`joined.${fmt}`, data)];
+  } finally { await remove(...names, ...parts); }
+}
+
+const files = (accept, extra = {}) =&gt; ({accept, ...extra});
+const time = (id, label) =&gt; ({id, label, type: &#x27;text&#x27;, placeholder: &#x27;e.g. 0:05&#x27;, default: &#x27;&#x27;});
+const sel = (id, label, options, def) =&gt; ({id, label, type: &#x27;select&#x27;, options, default: def ?? options[0]});
+const num = (id, label, def, min, max, step = 1) =&gt; ({id, label, type: &#x27;number&#x27;, default: def, min, max, step});
+const T = (id, cat, name, desc, input, params, fn) =&gt; ({id, cat, name, desc, input, params,
+  run: async (fl, p, ctx) =&gt; { const r = []; for (const f of fl) r.push(...await fn(f, p, ctx)); return r; }});
+const J = (id, cat, name, desc, input, params, fn) =&gt; ({id, cat, name, desc, input, params, run: fn});
+const vid = files(VIDEO), aud = files(AUDIO);
+
+export const videoTools = [
+  T(&#x27;video-trim&#x27;, &#x27;Video&#x27;, &#x27;Trim video&#x27;, &#x27;Keep or remove a section of a clip.&#x27;, files(VIDEO, {preview: &#x27;range&#x27;}),
+    [time(&#x27;start&#x27;, &#x27;Start&#x27;), time(&#x27;end&#x27;, &#x27;End&#x27;), sel(&#x27;mode&#x27;, &#x27;Selection&#x27;, [&#x27;keep&#x27;, &#x27;remove&#x27;]), sel(&#x27;precision&#x27;, &#x27;Cut&#x27;, [&#x27;exact&#x27;, &#x27;fast (no re-encode)&#x27;])],
+    async (f, p, ctx) =&gt; {
+      const {s, e, args} = span(p);
+      if (p.mode === &#x27;remove&#x27;) {
+        if (e == null) throw new Error(&#x27;Set an end time for the part to remove.&#x27;);
+        return withInput(f, async (i, info) =&gt; {
+          const fm = keepV(f), o = &#x27;out.&#x27; + fm, a = info.audio;
+          const g = `[0:v]select=&#x27;not(between(t,${s},${e}))&#x27;,setpts=N/FRAME_RATE/TB,${EVEN}[v]` + (a ? `;[0:a]aselect=&#x27;not(between(t,${s},${e}))&#x27;,asetpts=N/SR/TB[a]` : &#x27;&#x27;);
+          return [out(`${baseName(f.name)}-cut.${fm}`, await run([&#x27;-i&#x27;, i, &#x27;-filter_complex&#x27;, g, &#x27;-map&#x27;, &#x27;[v]&#x27;, ...(a ? [&#x27;-map&#x27;, &#x27;[a]&#x27;] : []), ...vcodec(fm), o], o, ctx))];
+        });
+      }
+      return withInput(f, async i =&gt; {
+        const fast = p.precision.startsWith(&#x27;fast&#x27;), fm = fast ? (ext(f.name) || &#x27;mp4&#x27;) : keepV(f), o = &#x27;out.&#x27; + fm;
+        return [out(`${baseName(f.name)}-trim.${fm}`, await run([...args, &#x27;-i&#x27;, i, ...(fast ? [&#x27;-c&#x27;, &#x27;copy&#x27;, &#x27;-avoid_negative_ts&#x27;, &#x27;make_zero&#x27;] : [...vcodec(fm), &#x27;-vf&#x27;, EVEN]), o], o, ctx))];
+      });
+    }),
+  J(&#x27;video-merge&#x27;, &#x27;Video&#x27;, &#x27;Merge videos&#x27;, &#x27;Join several videos, in the order listed.&#x27;, files(VIDEO, {multiple: true, min: 2}),
+    [sel(&#x27;size&#x27;, &#x27;Frame size&#x27;, [&#x27;same as first&#x27;, &#x27;1920x1080&#x27;, &#x27;1280x720&#x27;, &#x27;854x480&#x27;, &#x27;1080x1920&#x27;, &#x27;1080x1080&#x27;]), sel(&#x27;format&#x27;, &#x27;Format&#x27;, [&#x27;mp4&#x27;, &#x27;webm&#x27;, &#x27;mkv&#x27;, &#x27;mov&#x27;])],
+    (fl, p, ctx) =&gt; { const [width, height] = p.size.includes(&#x27;x&#x27;) ? p.size.split(&#x27;x&#x27;).map(Number) : []; return joinVideos(fl.map(file =&gt; ({file})), {width, height, fmt: p.format}, ctx); }),
+  T(&#x27;video-add-audio&#x27;, &#x27;Video&#x27;, &#x27;Add audio to video&#x27;, &#x27;Replace or mix in a music track.&#x27;, vid,
+    [{id: &#x27;audio&#x27;, label: &#x27;Audio file&#x27;, type: &#x27;file&#x27;, accept: AUDIO}, sel(&#x27;mode&#x27;, &#x27;Mode&#x27;, [&#x27;mix&#x27;, &#x27;replace&#x27;]), num(&#x27;volume&#x27;, &#x27;Music volume %&#x27;, 100, 0, 300)],
+    async (f, p, ctx) =&gt; withInput(f, async (i, info) =&gt; {
+      const m = await write(p.audio, &#x27;mus&#x27;), fm = keepV(f), o = &#x27;out.&#x27; + fm, vol = p.volume / 100;
+      const g = p.mode === &#x27;mix&#x27; &amp;&amp; info.audio ? `[1:a]volume=${vol}[m];[0:a][m]amix=inputs=2:duration=first[a]` : `[1:a]volume=${vol},apad[a]`;
+      try {
+        return [out(`${baseName(f.name)}-audio.${fm}`, await run([&#x27;-i&#x27;, i, &#x27;-stream_loop&#x27;, &#x27;-1&#x27;, &#x27;-i&#x27;, m, &#x27;-filter_complex&#x27;, g, &#x27;-map&#x27;, &#x27;0:v&#x27;, &#x27;-map&#x27;, &#x27;[a]&#x27;, ...vcodec(fm), &#x27;-vf&#x27;, EVEN, &#x27;-t&#x27;, String(info.duration), o], o, ctx))];
+      } finally { await remove(m); }
+    })),
+  T(&#x27;video-add-image&#x27;, &#x27;Video&#x27;, &#x27;Add image to video&#x27;, &#x27;Overlay a picture or watermark.&#x27;, vid,
+    [{id: &#x27;image&#x27;, label: &#x27;Image&#x27;, type: &#x27;file&#x27;, accept: &#x27;image/*&#x27;}, sel(&#x27;position&#x27;, &#x27;Position&#x27;, Object.keys(POS), &#x27;top-right&#x27;), num(&#x27;width&#x27;, &#x27;Width, % of video&#x27;, 25, 2, 100), time(&#x27;start&#x27;, &#x27;From&#x27;), time(&#x27;end&#x27;, &#x27;Until&#x27;)],
+    (f, p, ctx) =&gt; overlay(f, p.image, p, ctx, &#x27;image&#x27;, p.width / 100)),
+  T(&#x27;video-add-text&#x27;, &#x27;Video&#x27;, &#x27;Add text to video&#x27;, &#x27;Burn a title or caption into the picture.&#x27;, vid,
+    [{id: &#x27;text&#x27;, label: &#x27;Text&#x27;, type: &#x27;textarea&#x27;, default: &#x27;Your caption&#x27;}, sel(&#x27;position&#x27;, &#x27;Position&#x27;, Object.keys(POS), &#x27;bottom&#x27;), num(&#x27;size&#x27;, &#x27;Font size (px)&#x27;, 48, 10, 300), {id: &#x27;color&#x27;, label: &#x27;Colour&#x27;, type: &#x27;color&#x27;, default: &#x27;#ffffff&#x27;}, {id: &#x27;box&#x27;, label: &#x27;Dark background&#x27;, type: &#x27;checkbox&#x27;, default: true}, time(&#x27;start&#x27;, &#x27;From&#x27;), time(&#x27;end&#x27;, &#x27;Until&#x27;)],
+    async (f, p, ctx) =&gt; { if (!p.text.trim()) throw new Error(&#x27;Type some text first.&#x27;); return overlay(f, await textPng(p.text, p.size, p.color, p.box), p, ctx, &#x27;text&#x27;); }),
+  T(&#x27;video-remove-logo&#x27;, &#x27;Video&#x27;, &#x27;Remove logo&#x27;, &#x27;Blur out a fixed logo or watermark you are allowed to remove.&#x27;, files(VIDEO, {preview: &#x27;rect&#x27;}),
+    [num(&#x27;x&#x27;, &#x27;X&#x27;, 10, 0), num(&#x27;y&#x27;, &#x27;Y&#x27;, 10, 0), num(&#x27;w&#x27;, &#x27;Width&#x27;, 120, 4), num(&#x27;h&#x27;, &#x27;Height&#x27;, 60, 4)],
+    (f, p, ctx) =&gt; vf(f, ctx, {suffix: &#x27;clean&#x27;, v: info =&gt; {
+      const x = Math.max(1, Math.min(p.x, info.width - 6)), y = Math.max(1, Math.min(p.y, info.height - 6));
+      return `delogo=x=${x}:y=${y}:w=${Math.min(p.w, info.width - x - 1)}:h=${Math.min(p.h, info.height - y - 1)},${EVEN}`;
+    }})),
+  T(&#x27;video-crop&#x27;, &#x27;Video&#x27;, &#x27;Crop video&#x27;, &#x27;Cut away the edges. Drag on the preview to choose the area.&#x27;, files(VIDEO, {preview: &#x27;rect&#x27;}),
+    [num(&#x27;x&#x27;, &#x27;X&#x27;, 0, 0), num(&#x27;y&#x27;, &#x27;Y&#x27;, 0, 0), num(&#x27;w&#x27;, &#x27;Width (0 = full)&#x27;, 0, 0), num(&#x27;h&#x27;, &#x27;Height (0 = full)&#x27;, 0, 0), sel(&#x27;aspect&#x27;, &#x27;Or centre-crop to&#x27;, [&#x27;custom&#x27;, &#x27;1:1&#x27;, &#x27;16:9&#x27;, &#x27;9:16&#x27;, &#x27;4:5&#x27;, &#x27;4:3&#x27;])],
+    (f, p, ctx) =&gt; vf(f, ctx, {suffix: &#x27;crop&#x27;, v: info =&gt; {
+      if (p.aspect !== &#x27;custom&#x27;) { const [a, b] = p.aspect.split(&#x27;:&#x27;).map(Number), w = Math.min(info.width, info.height * a / b); return `crop=${even(w)}:${even(w * b / a)}`; }
+      const w = Math.min(p.w || info.width, info.width - p.x), h = Math.min(p.h || info.height, info.height - p.y);
+      return `crop=${even(w)}:${even(h)}:${p.x}:${p.y}`;
+    }})),
+  T(&#x27;video-rotate&#x27;, &#x27;Video&#x27;, &#x27;Rotate video&#x27;, &#x27;Turn by 90, 180, 270 or any angle.&#x27;, vid, [num(&#x27;angle&#x27;, &#x27;Degrees clockwise&#x27;, 90, -360, 360)],
+    (f, p, ctx) =&gt; { const a = ((p.angle % 360) + 360) % 360;
+      return vf(f, ctx, {suffix: &#x27;rotated&#x27;, v: ({90: &#x27;transpose=1&#x27;, 180: &#x27;hflip,vflip&#x27;, 270: &#x27;transpose=2&#x27;, 0: &#x27;null&#x27;}[a] || `rotate=${a}*PI/180:ow=rotw(${a}*PI/180):oh=roth(${a}*PI/180)`) + &#x27;,&#x27; + EVEN}); }),
+  T(&#x27;video-flip&#x27;, &#x27;Video&#x27;, &#x27;Flip video&#x27;, &#x27;Mirror horizontally or vertically.&#x27;, vid, [sel(&#x27;direction&#x27;, &#x27;Direction&#x27;, [&#x27;horizontal&#x27;, &#x27;vertical&#x27;, &#x27;both&#x27;])],
+    (f, p, ctx) =&gt; vf(f, ctx, {suffix: &#x27;flipped&#x27;, v: {horizontal: &#x27;hflip&#x27;, vertical: &#x27;vflip&#x27;, both: &#x27;hflip,vflip&#x27;}[p.direction] + &#x27;,&#x27; + EVEN})),
+  T(&#x27;video-resize&#x27;, &#x27;Video&#x27;, &#x27;Resize video&#x27;, &#x27;Change the dimensions.&#x27;, vid,
+    [num(&#x27;width&#x27;, &#x27;Width (0 = keep ratio)&#x27;, 1280, 0), num(&#x27;height&#x27;, &#x27;Height (0 = keep ratio)&#x27;, 0, 0), sel(&#x27;fit&#x27;, &#x27;If both set&#x27;, [&#x27;pad&#x27;, &#x27;stretch&#x27;, &#x27;fill and crop&#x27;])],
+    (f, p, ctx) =&gt; {
+      const {width: w, height: h} = p; if (!w &amp;&amp; !h) throw new Error(&#x27;Enter a width or a height.&#x27;);
+      const v = !w ? `scale=-2:${even(h)}` : !h ? `scale=${even(w)}:-2` : p.fit === &#x27;stretch&#x27; ? `scale=${even(w)}:${even(h)}`
+        : p.fit === &#x27;pad&#x27; ? `scale=${even(w)}:${even(h)}:force_original_aspect_ratio=decrease,pad=${even(w)}:${even(h)}:-1:-1`
+        : `scale=${even(w)}:${even(h)}:force_original_aspect_ratio=increase,crop=${even(w)}:${even(h)}`;
+      return vf(f, ctx, {suffix: &#x27;resized&#x27;, v: v + &#x27;,setsar=1&#x27;});
+    }),
+  T(&#x27;video-loop&#x27;, &#x27;Video&#x27;, &#x27;Loop video&#x27;, &#x27;Repeat a clip several times.&#x27;, vid, [num(&#x27;times&#x27;, &#x27;Total plays&#x27;, 3, 2, 50)],
+    (f, p, ctx) =&gt; withInput(f, async i =&gt; { const o = &#x27;out.&#x27; + (ext(f.name) || &#x27;mp4&#x27;);
+      return [out(`${baseName(f.name)}-loop.${ext(f.name) || &#x27;mp4&#x27;}`, await run([&#x27;-stream_loop&#x27;, String(p.times - 1), &#x27;-i&#x27;, i, &#x27;-c&#x27;, &#x27;copy&#x27;, o], o, ctx))]; })),
+  T(&#x27;video-volume&#x27;, &#x27;Video&#x27;, &#x27;Change video volume&#x27;, &#x27;Make the soundtrack louder, quieter or mute it.&#x27;, vid, [num(&#x27;volume&#x27;, &#x27;Volume %&#x27;, 150, 0, 1000)],
+    (f, p, ctx) =&gt; withInput(f, async (i, info) =&gt; { if (!info.audio) throw new Error(&#x27;That video has no audio.&#x27;); const fm = keepV(f), o = &#x27;out.&#x27; + fm;
+      const ac = fm === &#x27;webm&#x27; ? &#x27;libvorbis&#x27; : fm === &#x27;avi&#x27; ? &#x27;libmp3lame&#x27; : &#x27;aac&#x27;;
+      return [out(`${baseName(f.name)}-volume.${fm}`, await run([&#x27;-i&#x27;, i, &#x27;-c:v&#x27;, &#x27;copy&#x27;, &#x27;-af&#x27;, `volume=${p.volume / 100}`, &#x27;-c:a&#x27;, ac, o], o, ctx))]; })),
+  T(&#x27;video-speed&#x27;, &#x27;Video&#x27;, &#x27;Change video speed&#x27;, &#x27;Slow motion or fast forward, pitch preserved.&#x27;, vid, [num(&#x27;speed&#x27;, &#x27;Speed (×)&#x27;, 2, 0.25, 4, 0.05)],
+    (f, p, ctx) =&gt; vf(f, ctx, {suffix: `${p.speed}x`, v: `setpts=PTS/${p.speed},${EVEN}`, a: atempo(p.speed)})),
+  T(&#x27;video-stabilize&#x27;, &#x27;Video&#x27;, &#x27;Stabilize video&#x27;, &#x27;Reduce camera shake (single-pass).&#x27;, vid, [num(&#x27;strength&#x27;, &#x27;Search range (px)&#x27;, 16, 4, 64, 4)],
+    (f, p, ctx) =&gt; vf(f, ctx, {suffix: &#x27;stable&#x27;, v: `deshake=rx=${p.strength}:ry=${p.strength}:edge=mirror,${EVEN}`})),
+  T(&#x27;video-convert&#x27;, &#x27;Convert&#x27;, &#x27;Video converter&#x27;, &#x27;MP4, WebM, MKV, MOV, AVI, FLV, 3GP, MPG or GIF.&#x27;, vid,
+    [sel(&#x27;format&#x27;, &#x27;Format&#x27;, VFMT), sel(&#x27;quality&#x27;, &#x27;Quality&#x27;, [&#x27;optimal&#x27;, &#x27;best&#x27;, &#x27;better&#x27;, &#x27;lower&#x27;, &#x27;worst&#x27;]), sel(&#x27;resolution&#x27;, &#x27;Max height&#x27;, [&#x27;original&#x27;, &#x27;2160&#x27;, &#x27;1080&#x27;, &#x27;720&#x27;, &#x27;480&#x27;, &#x27;360&#x27;]), {id: &#x27;mute&#x27;, label: &#x27;Remove audio&#x27;, type: &#x27;checkbox&#x27;}],
+    (f, p, ctx) =&gt; withInput(f, async (i, info) =&gt; {
+      const fm = p.format, o = &#x27;out.&#x27; + fm, h = p.resolution === &#x27;original&#x27; ? null : +p.resolution;
+      const scale = h &amp;&amp; info.height &gt; h ? `scale=-2:${h}` : EVEN;
+      const v = fm === &#x27;gif&#x27; ? `fps=12,scale=${Math.min(info.width || 480, h ? Math.round(h * 16 / 9) : 480)}:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse` : fm === &#x27;3gp&#x27; ? &#x27;scale=352:288&#x27; : scale;
+      const crf = {best: 18, better: 20, optimal: 23, lower: 28, worst: 35}[p.quality];
+      return [out(`${baseName(f.name)}.${fm}`, await run([&#x27;-i&#x27;, i, &#x27;-vf&#x27;, v, ...vcodec(fm, crf), ...(p.mute || fm === &#x27;gif&#x27; ? [&#x27;-an&#x27;] : []), o], o, ctx))];
+    })),
+];
+
+const BANDS = [31, 62, 125, 250, 500, 1000, 2000, 4000, 8000, 16000];
+export const audioTools = [
+  T(&#x27;audio-trim&#x27;, &#x27;Audio&#x27;, &#x27;Trim audio&#x27;, &#x27;Cut a section, with fades. Make ringtones.&#x27;, files(AUDIO, {preview: &#x27;range&#x27;}),
+    [time(&#x27;start&#x27;, &#x27;Start&#x27;), time(&#x27;end&#x27;, &#x27;End&#x27;), num(&#x27;fadeIn&#x27;, &#x27;Fade in (s)&#x27;, 0, 0, 30, 0.5), num(&#x27;fadeOut&#x27;, &#x27;Fade out (s)&#x27;, 0, 0, 30, 0.5), sel(&#x27;format&#x27;, &#x27;Format&#x27;, [&#x27;same&#x27;, ...AFMT])],
+    (f, p, ctx) =&gt; {
+      const {s, e, args} = span(p);
+      return af(f, ctx, {suffix: &#x27;trim&#x27;, fmt: p.format === &#x27;same&#x27; ? null : p.format, pre: args, a: info =&gt; {
+        const len = (e ?? info.duration) - s, x = [];
+        if (p.fadeIn) x.push(`afade=t=in:d=${p.fadeIn}`);
+        if (p.fadeOut) x.push(`afade=t=out:st=${Math.max(0, len - p.fadeOut)}:d=${p.fadeOut}`);
+        return x.join(&#x27;,&#x27;);
+      }});
+    }),
+  T(&#x27;audio-volume&#x27;, &#x27;Audio&#x27;, &#x27;Change volume&#x27;, &#x27;Boost, reduce or normalise loudness.&#x27;, aud, [num(&#x27;volume&#x27;, &#x27;Volume %&#x27;, 150, 0, 1000), {id: &#x27;normalize&#x27;, label: &#x27;Normalise loudness instead&#x27;, type: &#x27;checkbox&#x27;}],
+    (f, p, ctx) =&gt; af(f, ctx, {suffix: &#x27;volume&#x27;, a: p.normalize ? &#x27;loudnorm=I=-16:TP=-1.5,aresample=44100&#x27; : `volume=${p.volume / 100}`})),
+  T(&#x27;audio-speed&#x27;, &#x27;Audio&#x27;, &#x27;Change speed&#x27;, &#x27;Faster or slower with the same pitch.&#x27;, aud, [num(&#x27;speed&#x27;, &#x27;Speed (×)&#x27;, 1.25, 0.25, 4, 0.05)],
+    (f, p, ctx) =&gt; af(f, ctx, {suffix: `${p.speed}x`, a: atempo(p.speed)})),
+  T(&#x27;audio-pitch&#x27;, &#x27;Audio&#x27;, &#x27;Change pitch&#x27;, &#x27;Shift by semitones without changing length.&#x27;, aud, [num(&#x27;semitones&#x27;, &#x27;Semitones&#x27;, 2, -12, 12)],
+    (f, p, ctx) =&gt; { const r = 2 ** (p.semitones / 12);
+      return af(f, ctx, {suffix: &#x27;pitch&#x27;, a: info =&gt; `asetrate=${Math.round(info.sampleRate * r)},aresample=${info.sampleRate},${atempo(1 / r)}`}); }),
+  T(&#x27;audio-equalizer&#x27;, &#x27;Audio&#x27;, &#x27;Equalizer&#x27;, &#x27;Ten-band frequency adjustment.&#x27;, aud, BANDS.map(b =&gt; num(&#x27;b&#x27; + b, b &gt;= 1000 ? `${b / 1000} kHz (dB)` : `${b} Hz (dB)`, 0, -12, 12)),
+    (f, p, ctx) =&gt; af(f, ctx, {suffix: &#x27;eq&#x27;, a: BANDS.filter(b =&gt; p[&#x27;b&#x27; + b]).map(b =&gt; `equalizer=f=${b}:t=o:w=1:g=${p[&#x27;b&#x27; + b]}`).join(&#x27;,&#x27;) || &#x27;anull&#x27;})),
+  T(&#x27;audio-reverse&#x27;, &#x27;Audio&#x27;, &#x27;Reverse audio&#x27;, &#x27;Play it backwards.&#x27;, aud, [], (f, p, ctx) =&gt; af(f, ctx, {suffix: &#x27;reversed&#x27;, a: &#x27;areverse&#x27;})),
+  J(&#x27;audio-join&#x27;, &#x27;Audio&#x27;, &#x27;Audio joiner&#x27;, &#x27;Join tracks in order, with optional crossfade.&#x27;, files(AUDIO, {multiple: true, min: 2}),
+    [num(&#x27;crossfade&#x27;, &#x27;Crossfade (s)&#x27;, 0, 0, 10, 0.5), sel(&#x27;format&#x27;, &#x27;Format&#x27;, AFMT)],
+    async (fl, p, ctx) =&gt; {
+      const names = [];
+      try {
+        for (const f of fl) names.push(await write(f));
+        const norm = names.map((_, k) =&gt; `[${k}:a]aresample=44100,aformat=channel_layouts=stereo[n${k}]`);
+        let g;
+        if (p.crossfade &gt; 0) { let prev = &#x27;n0&#x27;; for (let k = 1; k &lt; names.length; k++) { norm.push(`[${prev}][n${k}]acrossfade=d=${p.crossfade}[x${k}]`); prev = &#x27;x&#x27; + k; } g = norm.join(&#x27;;&#x27;); var last = prev; }
+        else { g = [...norm, names.map((_, k) =&gt; `[n${k}]`).join(&#x27;&#x27;) + `concat=n=${names.length}:v=0:a=1[a]`].join(&#x27;;&#x27;); var last = &#x27;a&#x27;; }
+        const o = &#x27;out.&#x27; + p.format;
+        return [out(`joined.${p.format}`, await run([...names.flatMap(n =&gt; [&#x27;-i&#x27;, n]), &#x27;-filter_complex&#x27;, g, &#x27;-map&#x27;, `[${last}]`, ...acodec(p.format), o], o, ctx))];
+      } finally { await remove(...names); }
+    }),
+  T(&#x27;audio-convert&#x27;, &#x27;Convert&#x27;, &#x27;Audio converter&#x27;, &#x27;Also extracts the soundtrack from a video.&#x27;, aud,
+    [sel(&#x27;format&#x27;, &#x27;Format&#x27;, AFMT), sel(&#x27;bitrate&#x27;, &#x27;Bitrate (kbps)&#x27;, [&#x27;auto&#x27;, &#x27;64&#x27;, &#x27;128&#x27;, &#x27;192&#x27;, &#x27;256&#x27;, &#x27;320&#x27;]), sel(&#x27;sampleRate&#x27;, &#x27;Sample rate&#x27;, [&#x27;original&#x27;, &#x27;48000&#x27;, &#x27;44100&#x27;, &#x27;22050&#x27;, &#x27;16000&#x27;, &#x27;8000&#x27;]), sel(&#x27;channels&#x27;, &#x27;Channels&#x27;, [&#x27;original&#x27;, &#x27;mono&#x27;, &#x27;stereo&#x27;]),
+     num(&#x27;fadeIn&#x27;, &#x27;Fade in (s)&#x27;, 0, 0, 30, 0.5), num(&#x27;fadeOut&#x27;, &#x27;Fade out (s)&#x27;, 0, 0, 30, 0.5), {id: &#x27;reverse&#x27;, label: &#x27;Reverse&#x27;, type: &#x27;checkbox&#x27;}, {id: &#x27;novoice&#x27;, label: &#x27;Reduce centred vocals&#x27;, type: &#x27;checkbox&#x27;},
+     ...[&#x27;title&#x27;, &#x27;artist&#x27;, &#x27;album&#x27;, &#x27;genre&#x27;, &#x27;date&#x27;, &#x27;comment&#x27;].map(k =&gt; ({id: k, label: &#x27;Tag: &#x27; + k, type: &#x27;text&#x27;, default: &#x27;&#x27;}))],
+    (f, p, ctx) =&gt; af(f, ctx, {suffix: &#x27;converted&#x27;, fmt: p.format, kbps: p.bitrate === &#x27;auto&#x27; ? null : p.bitrate,
+      post: [...(p.sampleRate === &#x27;original&#x27; ? [] : [&#x27;-ar&#x27;, p.sampleRate]), ...(p.channels === &#x27;original&#x27; ? [] : [&#x27;-ac&#x27;, p.channels === &#x27;mono&#x27; ? &#x27;1&#x27; : &#x27;2&#x27;]),
+        ...[&#x27;title&#x27;, &#x27;artist&#x27;, &#x27;album&#x27;, &#x27;genre&#x27;, &#x27;date&#x27;, &#x27;comment&#x27;].flatMap(k =&gt; p[k] ? [&#x27;-metadata&#x27;, `${k}=${p[k]}`] : [])],
+      a: info =&gt; { const x = [];
+        if (p.novoice) x.push(&#x27;aformat=channel_layouts=stereo,pan=stereo|c0=c0-c1|c1=c1-c0&#x27;);
+        if (p.reverse) x.push(&#x27;areverse&#x27;);
+        if (p.fadeIn) x.push(`afade=t=in:d=${p.fadeIn}`);
+        if (p.fadeOut) x.push(`afade=t=out:st=${Math.max(0, info.duration - p.fadeOut)}:d=${p.fadeOut}`);
+        return x.join(&#x27;,&#x27;); }})),
+];
+</code></pre></details><details><summary>public/js/pdf.js</summary><pre><code>// PDF tools: pdf-lib (page work), pdf.js (rendering and text), qpdf (encryption and stream recompression).
+import {V, baseName, buf, out, script, canvasBlob, escapeHtml, loadImage} from &#x27;./core.js&#x27;;
+import {htmlToPdf} from &#x27;./render.js&#x27;;
+
+let pdfjs;
+async function reader() {
+  if (!pdfjs) { pdfjs = await import(V + &#x27;pdfjs/pdf.min.mjs&#x27;); pdfjs.GlobalWorkerOptions.workerSrc = V + &#x27;pdfjs/pdf.worker.min.mjs&#x27;; }
+  return pdfjs;
+}
+export async function openPdf(file, password) {
+  const lib = await reader();
+  try { return await lib.getDocument({data: await buf(file), password, isEvalSupported: false, cMapUrl: V + &#x27;pdfjs/cmaps/&#x27;, cMapPacked: true, standardFontDataUrl: V + &#x27;pdfjs/standard_fonts/&#x27;}).promise; }
+  catch (e) { if (e.name === &#x27;PasswordException&#x27;) throw new Error(`${file.name} is password protected. Use Unlock PDF first.`); throw e; }
+}
+const lib = async () =&gt; { await script(&#x27;pdf-lib.min.js&#x27;); return window.PDFLib; };
+async function load(file) {
+  const {PDFDocument} = await lib();
+  try { return await PDFDocument.load(await buf(file)); }
+  catch (e) { throw new Error(/encrypt/i.test(e.message) ? `${file.name} is password protected. Use Unlock PDF first.` : `${file.name} is not a readable PDF.`); }
+}
+export function pageList(spec, count) {
+  if (!spec?.trim() || spec.trim() === &#x27;all&#x27;) return [...Array(count).keys()];
+  const r = [];
+  for (const part of spec.split(&#x27;,&#x27;)) {
+    const m = part.trim().match(/^(\d+)(?:\s*-\s*(\d+|end)?)?$/i);
+    if (!m) throw new Error(`Bad page range &quot;${part.trim()}&quot;. Example: 1-3, 5, 8-end`);
+    const a = +m[1], b = part.includes(&#x27;-&#x27;) ? (!m[2] || m[2] === &#x27;end&#x27; ? count : +m[2]) : a;
+    if (a &lt; 1 || b &gt; count || b &lt; a) throw new Error(`Pages must be between 1 and ${count}.`);
+    for (let i = a; i &lt;= b; i++) r.push(i - 1);
+  }
+  return r;
+}
+async function renderPage(page, dpi) {
+  const vp = page.getViewport({scale: dpi / 72}), c = document.createElement(&#x27;canvas&#x27;);
+  c.width = Math.ceil(vp.width); c.height = Math.ceil(vp.height);
+  await page.render({canvasContext: c.getContext(&#x27;2d&#x27;), viewport: vp, background: &#x27;#fff&#x27;}).promise;
+  return c;
+}
+// Group positioned text into rows of cells; a wide horizontal gap starts a new cell.
+async function layout(page) {
+  const {items} = await page.getTextContent(), rows = [];
+  for (const it of items.filter(i =&gt; i.str.trim()).sort((a, b) =&gt; b.transform[5] - a.transform[5] || a.transform[4] - b.transform[4])) {
+    const y = it.transform[5], size = Math.hypot(it.transform[0], it.transform[1]) || 10;
+    let row = rows.find(r =&gt; Math.abs(r.y - y) &lt; size * 0.45);
+    if (!row) rows.push(row = {y, size, items: []});
+    row.items.push({x: it.transform[4], w: it.width, s: it.str, size});
+  }
+  return rows.sort((a, b) =&gt; b.y - a.y).map(r =&gt; {
+    const cells = [];
+    for (const i of r.items.sort((a, b) =&gt; a.x - b.x)) {
+      const last = cells.at(-1), gap = last ? i.x - last.end : 0;
+      if (!last || gap &gt; r.size * 1.4) cells.push({x: i.x, end: i.x + i.w, s: i.s});
+      else { last.s += (gap &gt; r.size * 0.18 &amp;&amp; !last.s.endsWith(&#x27; &#x27;) ? &#x27; &#x27; : &#x27;&#x27;) + i.s; last.end = i.x + i.w; }
+    }
+    return {y: r.y, size: r.size, cells};
+  });
+}
+async function textPages(file, ctx) {
+  const doc = await openPdf(file), pages = [];
+  for (let n = 1; n &lt;= doc.numPages; n++) { ctx.progress(n / doc.numPages); pages.push(await layout(await doc.getPage(n))); }
+  if (!pages.some(p =&gt; p.length)) throw new Error(&#x27;No selectable text found. This looks like a scanned PDF, and OCR is not included.&#x27;);
+  return pages;
+}
+
+async function qpdf(file, args) {
+  await script(&#x27;qpdf/qpdf.js&#x27;);
+  const log = [];
+  const m = await window.Module({locateFile: () =&gt; V + &#x27;qpdf/qpdf.wasm&#x27;, print: s =&gt; log.push(s), printErr: s =&gt; log.push(s)});
+  m.FS.writeFile(&#x27;/in.pdf&#x27;, await buf(file));
+  let code;
+  try { code = m.callMain([...args, &#x27;/in.pdf&#x27;, &#x27;/out.pdf&#x27;]); } catch (e) { code = e.status ?? 2; }
+  if (code !== 0 &amp;&amp; code !== 3) throw new Error(/password/i.test(log.join()) ? &#x27;Wrong or missing password.&#x27; : &#x27;qpdf: &#x27; + log.slice(-2).join(&#x27; &#x27;));
+  return m.FS.readFile(&#x27;/out.pdf&#x27;);
+}
+
+const PDF = {accept: &#x27;.pdf,application/pdf&#x27;};
+const each = fn =&gt; async (fl, p, ctx) =&gt; { const r = []; for (const f of fl) r.push(...await fn(f, p, ctx)); return r; };
+const T = (id, name, desc, input, params, fn) =&gt; ({id, cat: &#x27;PDF&#x27;, name, desc, input, params, run: each(fn)});
+const text = (id, label, def = &#x27;&#x27;, placeholder = &#x27;&#x27;) =&gt; ({id, label, type: &#x27;text&#x27;, default: def, placeholder});
+const sel = (id, label, options) =&gt; ({id, label, type: &#x27;select&#x27;, options, default: options[0]});
+
+const toImage = (fmt, type) =&gt; T(`pdf-to-${fmt}`, `PDF to ${fmt.toUpperCase()}`, `Each page as a ${fmt.toUpperCase()} image.`, PDF,
+  [text(&#x27;pages&#x27;, &#x27;Pages&#x27;, &#x27;&#x27;, &#x27;all, or 1-3, 5&#x27;), sel(&#x27;dpi&#x27;, &#x27;Resolution (DPI)&#x27;, [&#x27;150&#x27;, &#x27;96&#x27;, &#x27;300&#x27;])],
+  async (f, p, ctx) =&gt; {
+    const doc = await openPdf(f), list = pageList(p.pages, doc.numPages), r = [];
+    for (const [k, i] of list.entries()) {
+      ctx.progress(k / list.length);
+      r.push(out(`${baseName(f.name)}-page${i + 1}.${fmt}`, await canvasBlob(await renderPage(await doc.getPage(i + 1), +p.dpi), type, 0.92)));
+    }
+    return r;
+  });
+
+async function imagesToPdf(files, p) {
+  const {PDFDocument} = await lib(), doc = await PDFDocument.create();
+  for (const f of files) {
+    const img = await loadImage(f), c = document.createElement(&#x27;canvas&#x27;);
+    c.width = img.naturalWidth; c.height = img.naturalHeight;
+    const x = c.getContext(&#x27;2d&#x27;), jpg = /jpe?g/i.test(f.type || f.name);
+    if (jpg) { x.fillStyle = &#x27;#fff&#x27;; x.fillRect(0, 0, c.width, c.height); }
+    x.drawImage(img, 0, 0);
+    const bytes = await buf(await canvasBlob(c, jpg ? &#x27;image/jpeg&#x27; : &#x27;image/png&#x27;, 0.92));
+    const e = jpg ? await doc.embedJpg(bytes) : await doc.embedPng(bytes);
+    const m = +p.margin;
+    let [W, H] = p.size === &#x27;fit image&#x27; ? [e.width * 0.75 + m * 2, e.height * 0.75 + m * 2] : p.size === &#x27;Letter&#x27; ? [612, 792] : [595.28, 841.89];
+    if (p.size !== &#x27;fit image&#x27; &amp;&amp; e.width &gt; e.height) [W, H] = [H, W];
+    const s = Math.min((W - m * 2) / e.width, (H - m * 2) / e.height);
+    doc.addPage([W, H]).drawImage(e, {x: (W - e.width * s) / 2, y: (H - e.height * s) / 2, width: e.width * s, height: e.height * s});
+  }
+  return [out(files.length &gt; 1 ? &#x27;images.pdf&#x27; : baseName(files[0].name) + &#x27;.pdf&#x27;, await doc.save())];
+}
+const imgTool = (id, name, accept) =&gt; ({id, cat: &#x27;PDF&#x27;, name, desc: &#x27;One page per picture, in the order listed.&#x27;, input: {accept, multiple: true},
+  params: [sel(&#x27;size&#x27;, &#x27;Page size&#x27;, [&#x27;A4&#x27;, &#x27;Letter&#x27;, &#x27;fit image&#x27;]), {id: &#x27;margin&#x27;, label: &#x27;Margin (pt)&#x27;, type: &#x27;number&#x27;, default: 0, min: 0, max: 100}], run: imagesToPdf});
+
+export const pdfTools = [
+  {id: &#x27;pdf-merge&#x27;, cat: &#x27;PDF&#x27;, name: &#x27;Merge PDF&#x27;, desc: &#x27;Combine files in the order listed.&#x27;, input: {...PDF, multiple: true, min: 2}, params: [],
+    run: async fl =&gt; { const {PDFDocument} = await lib(), d = await PDFDocument.create();
+      for (const f of fl) { const s = await load(f); (await d.copyPages(s, s.getPageIndices())).forEach(pg =&gt; d.addPage(pg)); }
+      return [out(&#x27;merged.pdf&#x27;, await d.save())]; }},
+  T(&#x27;pdf-split&#x27;, &#x27;Split PDF&#x27;, &#x27;Extract ranges, or one file per page.&#x27;, PDF, [sel(&#x27;mode&#x27;, &#x27;Mode&#x27;, [&#x27;extract pages&#x27;, &#x27;one file per page&#x27;, &#x27;one file per range&#x27;]), text(&#x27;pages&#x27;, &#x27;Pages&#x27;, &#x27;&#x27;, &#x27;1-3, 5, 8-end&#x27;)],
+    async (f, p) =&gt; {
+      const {PDFDocument} = await lib(), src = await load(f), n = src.getPageCount();
+      const groups = p.mode === &#x27;one file per page&#x27; ? pageList(p.pages, n).map(i =&gt; [i]) : p.mode === &#x27;one file per range&#x27; ? (p.pages || `1-${n}`).split(&#x27;,&#x27;).map(s =&gt; pageList(s, n)) : [pageList(p.pages, n)];
+      const r = [];
+      for (const [k, g] of groups.entries()) {
+        const d = await PDFDocument.create(); (await d.copyPages(src, g)).forEach(pg =&gt; d.addPage(pg));
+        r.push(out(`${baseName(f.name)}-${p.mode === &#x27;one file per page&#x27; ? &#x27;page&#x27; + (g[0] + 1) : &#x27;part&#x27; + (k + 1)}.pdf`, await d.save()));
+      }
+      return r;
+    }),
+  T(&#x27;pdf-compress&#x27;, &#x27;Compress PDF&#x27;, &#x27;Shrink file size.&#x27;, PDF, [sel(&#x27;level&#x27;, &#x27;Method&#x27;, [&#x27;lossless (keeps text)&#x27;, &#x27;strong (pages become images)&#x27;, &#x27;maximum (pages become images)&#x27;])],
+    async (f, p, ctx) =&gt; {
+      let data;
+      if (p.level.startsWith(&#x27;lossless&#x27;)) data = await qpdf(f, [&#x27;--object-streams=generate&#x27;, &#x27;--recompress-flate&#x27;, &#x27;--compression-level=9&#x27;]);
+      else {
+        const {PDFDocument} = await lib(), src = await openPdf(f), d = await PDFDocument.create(), [dpi, q] = p.level.startsWith(&#x27;strong&#x27;) ? [120, 0.7] : [80, 0.5];
+        for (let n = 1; n &lt;= src.numPages; n++) {
+          ctx.progress(n / src.numPages);
+          const page = await src.getPage(n), vp = page.getViewport({scale: 1}), c = await renderPage(page, dpi);
+          const e = await d.embedJpg(await buf(await canvasBlob(c, &#x27;image/jpeg&#x27;, q)));
+          d.addPage([vp.width, vp.height]).drawImage(e, {x: 0, y: 0, width: vp.width, height: vp.height});
+        }
+        data = await d.save();
+      }
+      if (data.length &gt;= f.size) { ctx.note(`${f.name} is already compact; the original is returned unchanged.`); return [out(f.name, f)]; }
+      ctx.note(`${f.name}: ${Math.round(100 - data.length / f.size * 100)}% smaller.`);
+      return [out(baseName(f.name) + &#x27;-compressed.pdf&#x27;, data)];
+    }),
+  T(&#x27;pdf-protect&#x27;, &#x27;Protect PDF&#x27;, &#x27;Add an AES-256 password.&#x27;, PDF, [{id: &#x27;password&#x27;, label: &#x27;Password&#x27;, type: &#x27;password&#x27;, default: &#x27;&#x27;}],
+    async (f, p) =&gt; { if (!p.password) throw new Error(&#x27;Enter a password.&#x27;); return [out(baseName(f.name) + &#x27;-protected.pdf&#x27;, await qpdf(f, [&#x27;--encrypt&#x27;, p.password, p.password, &#x27;256&#x27;, &#x27;--&#x27;]))]; }),
+  T(&#x27;pdf-unlock&#x27;, &#x27;Unlock PDF&#x27;, &#x27;Remove a password you know.&#x27;, PDF, [{id: &#x27;password&#x27;, label: &#x27;Current password&#x27;, type: &#x27;password&#x27;, default: &#x27;&#x27;}],
+    async (f, p) =&gt; [out(baseName(f.name) + &#x27;-unlocked.pdf&#x27;, await qpdf(f, [&#x27;--password=&#x27; + p.password, &#x27;--decrypt&#x27;]))]),
+  T(&#x27;pdf-rotate&#x27;, &#x27;Rotate PDF&#x27;, &#x27;Turn all or selected pages.&#x27;, PDF, [sel(&#x27;angle&#x27;, &#x27;Degrees clockwise&#x27;, [&#x27;90&#x27;, &#x27;180&#x27;, &#x27;270&#x27;]), text(&#x27;pages&#x27;, &#x27;Pages&#x27;, &#x27;&#x27;, &#x27;all&#x27;)],
+    async (f, p) =&gt; { const d = await load(f), {degrees} = await lib();
+      for (const i of pageList(p.pages, d.getPageCount())) { const pg = d.getPage(i); pg.setRotation(degrees((pg.getRotation().angle + +p.angle) % 360)); }
+      return [out(baseName(f.name) + &#x27;-rotated.pdf&#x27;, await d.save())]; }),
+  T(&#x27;pdf-page-numbers&#x27;, &#x27;Add page numbers&#x27;, &#x27;Stamp numbers on every page.&#x27;, PDF,
+    [sel(&#x27;position&#x27;, &#x27;Position&#x27;, [&#x27;bottom centre&#x27;, &#x27;bottom right&#x27;, &#x27;bottom left&#x27;, &#x27;top centre&#x27;, &#x27;top right&#x27;]), sel(&#x27;format&#x27;, &#x27;Format&#x27;, [&#x27;n&#x27;, &#x27;n / total&#x27;, &#x27;Page n of total&#x27;]), {id: &#x27;start&#x27;, label: &#x27;Start at&#x27;, type: &#x27;number&#x27;, default: 1}],
+    async (f, p) =&gt; {
+      const d = await load(f), {StandardFonts, rgb, degrees} = await lib(), font = await d.embedFont(StandardFonts.Helvetica), total = d.getPageCount() + p.start - 1;
+      d.getPages().forEach((pg, i) =&gt; {
+        const label = p.format.replace(&#x27;total&#x27;, total).replace(&#x27;n&#x27;, i + p.start), box = pg.getCropBox(), a = ((pg.getRotation().angle % 360) + 360) % 360;
+        const [W, H] = a % 180 ? [box.height, box.width] : [box.width, box.height], tw = font.widthOfTextAtSize(label, 11);
+        const u = p.position.includes(&#x27;centre&#x27;) ? (W - tw) / 2 : p.position.includes(&#x27;right&#x27;) ? W - tw - 28 : 28, v = p.position.startsWith(&#x27;top&#x27;) ? H - 28 : 20;
+        // map visual coordinates onto the (possibly rotated) page
+        const [x, y] = a === 90 ? [box.width - v, u] : a === 180 ? [box.width - u, box.height - v] : a === 270 ? [v, box.height - u] : [u, v];
+        pg.drawText(label, {x: box.x + x, y: box.y + y, size: 11, font, color: rgb(0.15, 0.15, 0.15), rotate: degrees(a)});
+      });
+      return [out(baseName(f.name) + &#x27;-numbered.pdf&#x27;, await d.save())];
+    }),
+  toImage(&#x27;jpg&#x27;, &#x27;image/jpeg&#x27;), toImage(&#x27;png&#x27;, &#x27;image/png&#x27;),
+  imgTool(&#x27;jpg-to-pdf&#x27;, &#x27;JPG to PDF&#x27;, &#x27;.jpg,.jpeg,image/jpeg&#x27;), imgTool(&#x27;png-to-pdf&#x27;, &#x27;PNG to PDF&#x27;, &#x27;.png,image/png&#x27;),
+  T(&#x27;pdf-to-word&#x27;, &#x27;PDF to Word&#x27;, &#x27;Editable text in a .docx. Complex layouts are simplified.&#x27;, PDF, [],
+    async (f, p, ctx) =&gt; {
+      const pages = await textPages(f, ctx); await script(&#x27;docx.umd.js&#x27;); const D = window.docx;
+      const sections = pages.map(rows =&gt; ({children: rows.map(r =&gt; new D.Paragraph({tabStops: r.cells.slice(1).map(c =&gt; ({type: &#x27;left&#x27;, position: Math.max(0, Math.round((c.x - r.cells[0].x) * 20))})),
+        children: [new D.TextRun({text: r.cells.map(c =&gt; c.s).join(&#x27;\t&#x27;), size: Math.round(r.size * 2)})]}))}));
+      return [out(baseName(f.name) + &#x27;.docx&#x27;, await D.Packer.toBlob(new D.Document({sections})))];
+    }),
+  T(&#x27;pdf-to-excel&#x27;, &#x27;PDF to Excel&#x27;, &#x27;Rows and columns detected from text positions.&#x27;, PDF, [],
+    async (f, p, ctx) =&gt; {
+      const pages = await textPages(f, ctx); await script(&#x27;xlsx.min.js&#x27;); const X = window.XLSX, wb = X.utils.book_new();
+      pages.forEach((rows, i) =&gt; {
+        const cols = [];
+        for (const x of rows.flatMap(r =&gt; r.cells.map(c =&gt; c.x)).sort((a, b) =&gt; a - b)) if (!cols.length || x - cols.at(-1) &gt; 14) cols.push(x);
+        const data = rows.map(r =&gt; { const line = Array(cols.length).fill(&#x27;&#x27;);
+          for (const c of r.cells) { let k = cols.findLastIndex(x =&gt; x &lt;= c.x + 1); k = Math.max(0, k); line[k] = line[k] ? line[k] + &#x27; &#x27; + c.s : /^-?[\d,]+(\.\d+)?$/.test(c.s) &amp;&amp; !/^0\d/.test(c.s) ? Number(c.s.replace(/,/g, &#x27;&#x27;)) : c.s; }
+          return line; });
+        X.utils.book_append_sheet(wb, X.utils.aoa_to_sheet(data), `Page ${i + 1}`);
+      });
+      return [out(baseName(f.name) + &#x27;.xlsx&#x27;, X.write(wb, {type: &#x27;array&#x27;, bookType: &#x27;xlsx&#x27;}))];
+    }),
+  T(&#x27;pdf-to-html&#x27;, &#x27;PDF to HTML&#x27;, &#x27;A single self-contained web page.&#x27;, PDF, [sel(&#x27;mode&#x27;, &#x27;Style&#x27;, [&#x27;look the same (page images)&#x27;, &#x27;reflowable text&#x27;])],
+    async (f, p, ctx) =&gt; {
+      let body = &#x27;&#x27;;
+      if (p.mode === &#x27;reflowable text&#x27;) body = (await textPages(f, ctx)).map(rows =&gt; &#x27;&lt;section&gt;&#x27; + rows.map(r =&gt; `&lt;p&gt;${escapeHtml(r.cells.map(c =&gt; c.s).join(&#x27;   &#x27;))}&lt;/p&gt;`).join(&#x27;&#x27;) + &#x27;&lt;/section&gt;&#x27;).join(&#x27;&lt;hr&gt;&#x27;);
+      else { const doc = await openPdf(f);
+        for (let n = 1; n &lt;= doc.numPages; n++) { ctx.progress(n / doc.numPages); const page = await doc.getPage(n);
+          body += `&lt;img alt=&quot;Page ${n}&quot; style=&quot;max-width:100%;display:block;margin:0 auto 16px&quot; src=&quot;${(await renderPage(page, 120)).toDataURL(&#x27;image/png&#x27;)}&quot;&gt;`; } }
+      return [out(baseName(f.name) + &#x27;.html&#x27;, `&lt;!doctype html&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;${escapeHtml(baseName(f.name))}&lt;/title&gt;&lt;body style=&quot;font-family:system-ui;max-width:900px;margin:24px auto;padding:0 16px&quot;&gt;${body}&lt;/body&gt;`)];
+    }),
+];
+</code></pre></details><details><summary>package.json</summary><pre><code>{
+  &quot;name&quot;: &quot;toolbench&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;description&quot;: &quot;Offline in-browser media and document toolkit&quot;,
+  &quot;scripts&quot;: {
+    &quot;vendor&quot;: &quot;node scripts/vendor.mjs&quot;,
+    &quot;dev&quot;: &quot;node scripts/serve.mjs&quot;
+  },
+  &quot;keywords&quot;: [],
+  &quot;author&quot;: &quot;&quot;,
+  &quot;license&quot;: &quot;ISC&quot;,
+  &quot;devDependencies&quot;: {
+    &quot;@ffmpeg/core&quot;: &quot;^0.12.10&quot;,
+    &quot;@ffmpeg/ffmpeg&quot;: &quot;^0.12.15&quot;,
+    &quot;@neslinesli93/qpdf-wasm&quot;: &quot;^0.3.1&quot;,
+    &quot;docx&quot;: &quot;^8.5.0&quot;,
+    &quot;esbuild&quot;: &quot;^0.24.2&quot;,
+    &quot;fflate&quot;: &quot;^0.8.4&quot;,
+    &quot;heic2any&quot;: &quot;^0.0.4&quot;,
+    &quot;html2canvas&quot;: &quot;^1.4.1&quot;,
+    &quot;jszip&quot;: &quot;^3.10.1&quot;,
+    &quot;libarchive.js&quot;: &quot;^2.0.2&quot;,
+    &quot;mammoth&quot;: &quot;^1.13.1&quot;,
+    &quot;mespeak&quot;: &quot;^2.0.2&quot;,
+    &quot;pdf-lib&quot;: &quot;^1.17.1&quot;,
+    &quot;pdfjs-dist&quot;: &quot;^4.10.38&quot;,
+    &quot;wawoff2&quot;: &quot;^2.0.1&quot;,
+    &quot;xlsx&quot;: &quot;^0.18.5&quot;
+  },
+  &quot;private&quot;: true
+}</code></pre></details></dialog><dialog id="outage-risk"><button class="x" aria-label="Close">×</button><h2>Outage risk modelling study</h2><p>Tests how well vegetation condition and outage history rank outage risk across a power network.</p><h4>How it works</h4><ul><li>Outages matched to network sections by location</li><li>Models compared on feeders held out from training</li><li>Gradient-boosted count models in Python</li></ul><h4>Status</h4><p>Exploratory. History was the strongest signal; not ready for forecasting.</p><h4>Code</h4><p class="ph">Code sample coming soon.</p></dialog><dialog id="knowledge-chatbot"><button class="x" aria-label="Close">×</button><h2>Enterprise knowledge chatbot blueprint</h2><p>A design for an assistant over company documents that runs fully locally.</p><h4>How it works</h4><ul><li>Stages: infrastructure, connectors, ingestion, retrieval, interface</li><li>Local models chosen by hardware tier</li><li>Main cautions: chunking quality and access control</li></ul><h4>Status</h4><p>Design only.</p><h4>Code</h4><p class="ph">Code sample coming soon.</p></dialog><dialog id="geodata-qc"><button class="x" aria-label="Close">×</button><h2>Geodata QC automation</h2><p>Runs a set of database quality checks and reports pass, fail or review.</p><h4>How it works</h4><ul><li>FastAPI backend with a single-page front end</li><li>22 checks against PostgreSQL/PostGIS</li><li>Automatic pass rules where the answer is deterministic</li></ul><h4>Status</h4><p>Built as a working web app.</p><h4>Code</h4><p class="ph">Code sample coming soon.</p></dialog><dialog id="document-extractor"><button class="x" aria-label="Close">×</button><h2>Document intelligence extractor</h2><p>Turns long technical and contract documents into structured tables.</p><h4>How it works</h4><ul><li>Single-page HTML app</li><li>A large language model extracts schedules, formulae, specifications and scope</li><li>Results shown in tabs with a raw JSON view</li></ul><h4>Status</h4><p>Prototype.</p><h4>Code</h4><p class="ph">Code sample coming soon.</p></dialog><dialog id="doclens"><button class="x" aria-label="Close">×</button><h2>DocLens: local document analysis</h2><p>Summarises and extracts from contracts and operations documents without sending them to a cloud model.</p><h4>How it works</h4><ul><li>A Flask server reads PDF and Word files</li><li>A local model served by Ollama does the extraction</li><li>A single-page interface selects the document type and fields</li></ul><h4>Status</h4><p>Working local tool.</p><h4>Code</h4><details><summary>README.md</summary><pre><code># DocLens
+
+Local document summarising and extraction with an open-source model running in Ollama.
+
+## Run
+
+    pip install -r requirements.txt
+    ollama serve
+    python3 server.py
+
+Then open http://localhost:5050. Meant for use on your own machine only, not as a public server.
+</code></pre></details><details><summary>server.py</summary><pre><code>&quot;&quot;&quot;
+DocLens Backend Server
+Run: python3 server.py
+Then open: http://localhost:5050
+&quot;&quot;&quot;
+
+from flask import Flask, request, jsonify, send_from_directory, Response, stream_with_context
+from flask_cors import CORS
+import fitz  # PyMuPDF
+import io
+import json
+import urllib.request
+import base64
+
+app = Flask(__name__, static_folder=&#x27;.&#x27;)
+CORS(app)
+
+OLLAMA_URL = &quot;http://localhost:11434&quot;
+
+try:
+    import docx as _docx
+    HAS_DOCX = True
+except ImportError:
+    HAS_DOCX = False
+
+# ── Text extraction ───────────────────────────────────────────────────────────
+
+def extract_pdf(file_bytes):
+    doc = fitz.open(stream=file_bytes, filetype=&quot;pdf&quot;)
+    pages = []
+    for page in doc:
+        pages.append(page.get_text())
+    doc.close()
+    return &quot;\n&quot;.join(pages).strip()
+
+def extract_pdf_with_images(file_bytes):
+    &quot;&quot;&quot;Extract text + render pages as base64 images for diagram detection.&quot;&quot;&quot;
+    doc = fitz.open(stream=file_bytes, filetype=&quot;pdf&quot;)
+    pages_text = []
+    page_images = []  # base64 PNG per page (low-res for LLM)
+    for i, page in enumerate(doc):
+        pages_text.append(page.get_text())
+        # Render page at 150 DPI for image extraction
+        mat = fitz.Matrix(1.5, 1.5)
+        pix = page.get_pixmap(matrix=mat)
+        img_bytes = pix.tobytes(&quot;png&quot;)
+        page_images.append({
+            &quot;page&quot;: i + 1,
+            &quot;base64&quot;: base64.b64encode(img_bytes).decode(&quot;utf-8&quot;)
+        })
+    doc.close()
+    return &quot;\n&quot;.join(pages_text).strip(), page_images
+
+def extract_docx(file_bytes):
+    if not HAS_DOCX:
+        raise RuntimeError(&quot;python-docx not installed. Run: pip install python-docx&quot;)
+    import docx
+    doc = docx.Document(io.BytesIO(file_bytes))
+    return &quot;\n&quot;.join(p.text for p in doc.paragraphs if p.text.strip())
+
+def extract_csv(file_bytes):
+    import csv
+    text = file_bytes.decode(&quot;utf-8&quot;, errors=&quot;replace&quot;)
+    reader = csv.reader(io.StringIO(text))
+    return &quot;\n&quot;.join(&quot;, &quot;.join(row) for row in reader)
+
+def extract_txt(file_bytes):
+    return file_bytes.decode(&quot;utf-8&quot;, errors=&quot;replace&quot;)
+
+def extract_text(filename, file_bytes, with_images=False):
+    ext = filename.rsplit(&quot;.&quot;, 1)[-1].lower()
+    if ext == &quot;pdf&quot;:
+        if with_images:
+            return extract_pdf_with_images(file_bytes)
+        return extract_pdf(file_bytes), []
+    elif ext == &quot;docx&quot;:
+        return extract_docx(file_bytes), []
+    elif ext == &quot;csv&quot;:
+        return extract_csv(file_bytes), []
+    else:
+        return extract_txt(file_bytes), []
+
+# ── Prompts ───────────────────────────────────────────────────────────────────
+
+CONTRACT_PROMPT = &quot;&quot;&quot;You are a contract analysis expert. Analyze the contract document below and extract the following information in a structured format:
+
+## 1. ARR (Annual Recurring Revenue)
+Extract any ARR figures, values, pricing, or revenue-related information. Include currency, amounts, and any conditions.
+
+## 2. Tier &amp; Modules to be Delivered
+Extract the service tier (e.g. Basic, Standard, Premium, Enterprise) and all modules, features, or deliverables associated with that tier.
+
+## 3. Contract Key Details
+Extract: contract start/end dates, renewal terms, payment schedule, SLAs, notice periods, and parties involved.
+
+## 4. Obligations &amp; Responsibilities
+List key obligations for each party.
+
+## 5. Important Clauses &amp; Risks
+Highlight any unusual, restrictive, or high-risk clauses (termination, liability, IP ownership, exclusivity, etc.).
+
+## 6. Other Useful Information
+Any other commercially important information not captured above.
+
+If any section is not present in the document, write &quot;Not found in document.&quot;
+Respond ONLY with the structured extraction. No preamble.
+
+Document:
+---
+{text}
+---&quot;&quot;&quot;
+
+CLIENT_DOC_PROMPT = &quot;&quot;&quot;You are an expert in vegetation management and utility right-of-way operations. Analyze the client document below and extract the following in a structured format:
+
+## 1. Right-of-Way (ROW) Information
+Extract easement details, ROW widths, ownership types (private/state/federal), and any legal or access considerations.
+
+## 2. Vegetation Management Operations
+Extract all operations mentioned:
+- Tree trimming activities and specifications
+- Tree removal activities and conditions
+- Danger tree identification criteria and procedures
+- Flat cutting / pruning methods used
+- Any chemical/biological control methods
+
+## 3. Circuit &amp; Trim Schedule
+Extract all circuit names/numbers, their mileage, and their scheduled or last trim year. Present as a table if possible.
+
+## 4. Maintenance Cycle &amp; Planning
+Extract the maintenance cycle target (e.g. 5-year cycle), miles per year targets, and overall plan timeline.
+
+## 5. Clearance Standards
+Extract any tree-to-conductor clearance requirements, voltage levels, and minimum clearance distances.
+
+## 6. Diagrams &amp; Visual Elements
+List any diagrams, maps, figures, or visual elements mentioned or detected in the document (pole diagrams, territory maps, circuit maps, etc.).
+
+## 7. Key Contacts &amp; Contractor Information
+Extract any contractor names, contact numbers, crew requirements, or operational staff details.
+
+## 8. Other Important Information
+Any other operationally significant information not captured above.
+
+If any section is not present in the document, write &quot;Not found in document.&quot;
+Respond ONLY with the structured extraction. No preamble.
+
+Document:
+---
+{text}
+---&quot;&quot;&quot;
+
+# ── Routes ────────────────────────────────────────────────────────────────────
+
+@app.route(&quot;/&quot;)
+def index():
+    return send_from_directory(&quot;.&quot;, &quot;index.html&quot;)
+
+@app.route(&quot;/ping&quot;)
+def ping():
+    return jsonify({&quot;status&quot;: &quot;ok&quot;, &quot;server&quot;: &quot;doclens&quot;})
+
+@app.route(&quot;/extract&quot;, methods=[&quot;POST&quot;])
+def extract():
+    if &quot;file&quot; not in request.files:
+        return jsonify({&quot;error&quot;: &quot;No file uploaded&quot;}), 400
+    f = request.files[&quot;file&quot;]
+    doc_type = request.form.get(&quot;doc_type&quot;, &quot;general&quot;)
+    with_images = doc_type == &quot;client&quot;  # extract page images for client docs
+
+    try:
+        file_bytes = f.read()
+        text, page_images = extract_text(f.filename, file_bytes, with_images=with_images)
+        if not text or len(text.strip()) &lt; 20:
+            return jsonify({&quot;error&quot;: &quot;Could not extract readable text. Is this a scanned image PDF?&quot;}), 422
+        trimmed = text[:60000]
+        return jsonify({
+            &quot;text&quot;: trimmed,
+            &quot;chars&quot;: len(text),
+            &quot;trimmed&quot;: len(text) &gt; 60000,
+            &quot;page_count&quot;: len(page_images),
+            &quot;pages&quot;: page_images[:5]  # send first 5 pages max for diagram display
+        })
+    except Exception as e:
+        return jsonify({&quot;error&quot;: str(e)}), 500
+
+@app.route(&quot;/summarize&quot;, methods=[&quot;POST&quot;])
+def summarize():
+    data = request.json
+    model   = data.get(&quot;model&quot;, &quot;llama3.2&quot;)
+    prompt  = data.get(&quot;prompt&quot;, &quot;&quot;)
+
+    payload = json.dumps({
+        &quot;model&quot;: model,
+        &quot;prompt&quot;: prompt,
+        &quot;stream&quot;: True
+    }).encode(&quot;utf-8&quot;)
+
+    req = urllib.request.Request(
+        f&quot;{OLLAMA_URL}/api/generate&quot;,
+        data=payload,
+        headers={&quot;Content-Type&quot;: &quot;application/json&quot;},
+        method=&quot;POST&quot;
+    )
+
+    def generate():
+        try:
+            with urllib.request.urlopen(req, timeout=300) as resp:
+                for line in resp:
+                    line = line.strip()
+                    if line:
+                        yield line + b&quot;\n&quot;
+        except Exception as e:
+            yield json.dumps({&quot;error&quot;: str(e)}).encode() + b&quot;\n&quot;
+
+    return Response(stream_with_context(generate()), mimetype=&quot;application/x-ndjson&quot;)
+
+@app.route(&quot;/models&quot;, methods=[&quot;GET&quot;])
+def models():
+    try:
+        req = urllib.request.Request(f&quot;{OLLAMA_URL}/api/tags&quot;)
+        with urllib.request.urlopen(req, timeout=5) as resp:
+            data = json.loads(resp.read())
+            names = [m[&quot;name&quot;] for m in data.get(&quot;models&quot;, [])]
+            return jsonify({&quot;models&quot;: names})
+    except Exception as e:
+        return jsonify({&quot;models&quot;: [], &quot;error&quot;: str(e)})
+
+@app.route(&quot;/prompts&quot;, methods=[&quot;GET&quot;])
+def get_prompts():
+    return jsonify({
+        &quot;contract&quot;: CONTRACT_PROMPT.replace(&quot;{text}&quot;, &quot;&quot;),
+        &quot;client&quot;:   CLIENT_DOC_PROMPT.replace(&quot;{text}&quot;, &quot;&quot;)
+    })
+
+if __name__ == &quot;__main__&quot;:
+    print(&quot;\n&quot; + &quot;=&quot;*50)
+    print(&quot;  DocLens is running!&quot;)
+    print(&quot;  Open: http://localhost:5050&quot;)
+    print(&quot;=&quot;*50 + &quot;\n&quot;)
+    app.run(port=5050, debug=False)
+</code></pre></details><details><summary>index.html</summary><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;DocLens — Local LLM Summarizer&lt;/title&gt;
+&lt;style&gt;
+  @import url(&#x27;https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=DM+Mono:wght@300;400;500&amp;display=swap&#x27;);
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0d0f0e; --surface: #141714; --surface2: #1c201c;
+    --border: #2a2e2a; --accent: #7fff6e; --text: #e8ede8;
+    --muted: #7a8a7a; --danger: #ff6b6b; --warn: #ffb347;
+    --blue: #6eb5ff; --radius: 12px;
+  }
+  body {
+    font-family: &#x27;DM Mono&#x27;, monospace;
+    background: var(--bg); color: var(--text);
+    min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; padding: 36px 20px;
+    background-image:
+      radial-gradient(ellipse at 20% 0%, rgba(127,255,110,0.05) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 100%, rgba(76,175,80,0.04) 0%, transparent 50%);
+  }
+
+  header { width: 100%; max-width: 860px; margin-bottom: 20px; display: flex; align-items: baseline; gap: 14px; }
+  header h1 { font-family: &#x27;DM Serif Display&#x27;, serif; font-size: 2rem; letter-spacing: -0.5px; }
+  header h1 span { color: var(--accent); font-style: italic; }
+  .badge { font-size: 0.65rem; background: rgba(127,255,110,0.12); color: var(--accent); border: 1px solid rgba(127,255,110,0.25); border-radius: 20px; padding: 3px 10px; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  /* Server banner */
+  #server-banner { width: 100%; max-width: 860px; margin-bottom: 18px; border-radius: 10px; padding: 13px 18px; font-size: 0.72rem; line-height: 1.7; border: 1px solid var(--border); display: flex; gap: 12px; align-items: flex-start; }
+  #server-banner.ok    { background: rgba(127,255,110,0.06); border-color: rgba(127,255,110,0.25); }
+  #server-banner.error { background: rgba(255,107,107,0.07); border-color: rgba(255,107,107,0.3); }
+  #server-banner.checking { background: var(--surface); }
+  .banner-icon { font-size: 1.1rem; flex-shrink: 0; }
+  .banner-body { flex: 1; }
+  .banner-title { font-weight: 500; margin-bottom: 2px; }
+  #server-banner.ok .banner-title { color: var(--accent); }
+  #server-banner.error .banner-title { color: var(--danger); }
+  #server-banner code { background: var(--surface2); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; font-size: 0.68rem; }
+  .retry-btn { margin-top: 6px; background: none; border: 1px solid var(--border); border-radius: 6px; color: var(--muted); font-family: &#x27;DM Mono&#x27;, monospace; font-size: 0.65rem; padding: 3px 10px; cursor: pointer; }
+  .retry-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+  .card { width: 100%; max-width: 860px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-bottom: 16px; }
+  .card-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+  .card-label::after { content: &#x27;&#x27;; flex: 1; height: 1px; background: var(--border); }
+
+  /* ── DOC TYPE SELECTOR ── */
+  .doc-type-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .doc-type-card {
+    border: 2px solid var(--border); border-radius: 10px; padding: 20px 18px;
+    cursor: pointer; transition: all 0.18s; background: var(--surface2);
+    position: relative;
+  }
+  .doc-type-card:hover { border-color: #4caf50; }
+  .doc-type-card.selected { border-color: var(--accent); background: rgba(127,255,110,0.05); }
+  .doc-type-card.selected::after {
+    content: &#x27;✓&#x27;; position: absolute; top: 12px; right: 14px;
+    color: var(--accent); font-size: 0.85rem;
+  }
+  .doc-type-icon { font-size: 1.8rem; margin-bottom: 10px; }
+  .doc-type-name { font-size: 0.9rem; font-weight: 500; margin-bottom: 6px; }
+  .doc-type-desc { font-size: 0.68rem; color: var(--muted); line-height: 1.6; }
+  .doc-type-tags { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 5px; }
+  .doc-tag { font-size: 0.58rem; padding: 2px 7px; border-radius: 4px; border: 1px solid var(--border); color: var(--muted); }
+  .doc-type-card.selected .doc-tag { border-color: rgba(127,255,110,0.3); color: var(--accent); }
+
+  /* ── MODEL GRID ── */
+  .model-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .model-option { border: 1px solid var(--border); border-radius: 8px; padding: 11px; cursor: pointer; transition: all 0.15s; background: var(--surface2); position: relative; }
+  .model-option:hover { border-color: #4caf50; }
+  .model-option.selected { border-color: var(--accent); background: rgba(127,255,110,0.06); }
+  .model-option.selected::before { content: &#x27;✓&#x27;; position: absolute; top: 8px; right: 10px; color: var(--accent); font-size: 0.7rem; }
+  .model-name { font-size: 0.78rem; font-weight: 500; margin-bottom: 3px; }
+  .model-meta { font-size: 0.63rem; color: var(--muted); }
+  .model-tag { display: inline-block; font-size: 0.58rem; padding: 2px 6px; border-radius: 4px; margin-top: 5px; background: rgba(127,255,110,0.1); color: var(--accent); }
+  .model-tag.na { background: rgba(255,107,107,0.1); color: var(--danger); }
+
+  /* ── UPLOAD ── */
+  #dropzone { border: 2px dashed var(--border); border-radius: var(--radius); padding: 40px 24px; text-align: center; cursor: pointer; transition: all 0.2s; }
+  #dropzone:hover, #dropzone.dragover { border-color: var(--accent); background: rgba(127,255,110,0.03); }
+  #dropzone input { display: none; }
+  .drop-icon { font-size: 2rem; margin-bottom: 10px; opacity: 0.6; }
+  .drop-title { font-family: &#x27;DM Serif Display&#x27;, serif; font-size: 1.05rem; margin-bottom: 5px; }
+  .drop-sub { font-size: 0.7rem; color: var(--muted); }
+  .drop-types { margin-top: 12px; display: flex; justify-content: center; gap: 7px; flex-wrap: wrap; }
+  .type-pill { font-size: 0.63rem; padding: 3px 10px; border: 1px solid var(--border); border-radius: 20px; color: var(--muted); }
+
+  #file-info { display: none; align-items: center; gap: 14px; background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 13px 16px; margin-top: 14px; }
+  .file-icon { font-size: 1.4rem; }
+  .file-details { flex: 1; }
+  .file-name { font-size: 0.78rem; }
+  .file-size { font-size: 0.65rem; color: var(--muted); margin-top: 2px; }
+  .file-chars { font-size: 0.65rem; margin-top: 3px; }
+  .file-chars.ok   { color: var(--accent); }
+  .file-chars.err  { color: var(--danger); }
+  .file-chars.warn { color: var(--warn); }
+  .remove-file { background: none; border: 1px solid var(--border); border-radius: 6px; color: var(--muted); font-size: 0.68rem; padding: 4px 10px; cursor: pointer; font-family: &#x27;DM Mono&#x27;, monospace; }
+  .remove-file:hover { color: var(--danger); border-color: var(--danger); }
+
+  /* ── EXTRACTION FIELDS (contract) ── */
+  .fields-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .field-check { display: flex; align-items: center; gap: 8px; font-size: 0.73rem; color: var(--text); cursor: pointer; padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface2); transition: all 0.15s; user-select: none; }
+  .field-check:hover { border-color: #4caf50; }
+  .field-check input { accent-color: var(--accent); width: 14px; height: 14px; cursor: pointer; }
+  .field-check.checked { border-color: rgba(127,255,110,0.4); background: rgba(127,255,110,0.04); }
+
+  /* ── OPTIONS ── */
+  .options-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .option-group label { font-size: 0.63rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); display: block; margin-bottom: 7px; }
+  select, textarea { width: 100%; background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-family: &#x27;DM Mono&#x27;, monospace; font-size: 0.76rem; padding: 9px 12px; outline: none; transition: border-color 0.15s; appearance: none; }
+  select:focus, textarea:focus { border-color: var(--accent); }
+  textarea { resize: vertical; min-height: 68px; line-height: 1.5; }
+
+  /* ── SUBMIT ── */
+  #submit-btn {
+    width: 100%; max-width: 860px; padding: 15px;
+    background: var(--accent); color: #0d0f0e;
+    border: none; border-radius: var(--radius);
+    font-family: &#x27;DM Mono&#x27;, monospace; font-size: 0.83rem; font-weight: 500;
+    cursor: pointer; letter-spacing: 0.05em; transition: all 0.2s;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    margin-bottom: 18px;
+  }
+  #submit-btn:hover:not(:disabled) { background: #a0ffb0; transform: translateY(-1px); box-shadow: 0 8px 24px rgba(127,255,110,0.2); }
+  #submit-btn:disabled { opacity: 0.35; cursor: not-allowed; transform: none; }
+
+  /* ── OUTPUT ── */
+  #output-card { display: none; width: 100%; max-width: 860px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; margin-bottom: 20px; }
+  .output-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; flex-wrap: wrap; gap: 10px; }
+  .output-title { font-family: &#x27;DM Serif Display&#x27;, serif; font-size: 1.05rem; }
+  .output-badges { display: flex; gap: 8px; }
+  .output-meta { font-size: 0.63rem; color: var(--accent); border: 1px solid rgba(127,255,110,0.3); padding: 3px 10px; border-radius: 20px; }
+  .output-type-badge { font-size: 0.63rem; padding: 3px 10px; border-radius: 20px; }
+  .output-type-badge.contract { color: var(--blue); border: 1px solid rgba(110,181,255,0.3); }
+  .output-type-badge.client   { color: var(--warn); border: 1px solid rgba(255,179,71,0.3); }
+
+  #summary-text { font-size: 0.8rem; line-height: 1.85; white-space: pre-wrap; }
+
+  /* Markdown-like headings in output */
+  #summary-text { }
+
+  /* ── DIAGRAM SECTION ── */
+  #diagrams-section { display: none; margin-top: 20px; border-top: 1px solid var(--border); padding-top: 18px; }
+  .diagrams-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: 12px; }
+  .diagram-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+  .diagram-thumb { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; cursor: pointer; transition: border-color 0.15s; }
+  .diagram-thumb:hover { border-color: var(--accent); }
+  .diagram-thumb img { width: 100%; display: block; }
+  .diagram-thumb-label { font-size: 0.6rem; color: var(--muted); padding: 5px 8px; background: var(--surface2); }
+
+  /* Lightbox */
+  #lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 1000; align-items: center; justify-content: center; }
+  #lightbox.open { display: flex; }
+  #lightbox img { max-width: 90vw; max-height: 90vh; border-radius: 8px; border: 1px solid var(--border); }
+  #lightbox-close { position: absolute; top: 20px; right: 24px; color: var(--text); font-size: 1.5rem; cursor: pointer; background: none; border: none; }
+
+  .progress-bar { width: 100%; height: 2px; background: var(--border); border-radius: 2px; margin-top: 14px; overflow: hidden; display: none; }
+  .progress-fill { height: 100%; background: var(--accent); animation: prog 2s ease-in-out infinite; }
+  @keyframes prog { 0%{width:0%;margin-left:0} 50%{width:60%;margin-left:20%} 100%{width:0%;margin-left:100%} }
+  .status-line { font-size: 0.67rem; color: var(--muted); margin-top: 8px; display: none; animation: blink 1.5s ease-in-out infinite; }
+  @keyframes blink { 0%,100%{opacity:0.4} 50%{opacity:1} }
+  .error-box { background: rgba(255,107,107,0.07); border: 1px solid rgba(255,107,107,0.3); border-radius: 8px; padding: 13px; font-size: 0.73rem; color: var(--danger); margin-top: 12px; display: none; white-space: pre-line; line-height: 1.7; }
+  .copy-btn { margin-top: 16px; background: none; border: 1px solid var(--border); border-radius: 6px; color: var(--muted); font-family: &#x27;DM Mono&#x27;, monospace; font-size: 0.68rem; padding: 6px 14px; cursor: pointer; transition: all 0.15s; }
+  .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;header&gt;
+  &lt;h1&gt;Doc&lt;span&gt;Lens&lt;/span&gt;&lt;/h1&gt;
+  &lt;span class=&quot;badge&quot;&gt;Local LLM · Private&lt;/span&gt;
+&lt;/header&gt;
+
+&lt;!-- Server banner --&gt;
+&lt;div id=&quot;server-banner&quot; class=&quot;checking&quot;&gt;
+  &lt;div class=&quot;banner-icon&quot; id=&quot;banner-icon&quot;&gt;⏳&lt;/div&gt;
+  &lt;div class=&quot;banner-body&quot;&gt;
+    &lt;div class=&quot;banner-title&quot; id=&quot;banner-title&quot;&gt;Checking server...&lt;/div&gt;
+    &lt;div id=&quot;banner-detail&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- STEP 1: Document Type --&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;div class=&quot;card-label&quot;&gt;Step 1 — Document Type&lt;/div&gt;
+  &lt;div class=&quot;doc-type-grid&quot;&gt;
+    &lt;div class=&quot;doc-type-card selected&quot; id=&quot;dtype-contract&quot; onclick=&quot;selectDocType(&#x27;contract&#x27;)&quot;&gt;
+      &lt;div class=&quot;doc-type-icon&quot;&gt;📋&lt;/div&gt;
+      &lt;div class=&quot;doc-type-name&quot;&gt;Contract Document&lt;/div&gt;
+      &lt;div class=&quot;doc-type-desc&quot;&gt;Service agreements, MSAs, SOWs, subscription contracts. Extracts commercial and legal data.&lt;/div&gt;
+      &lt;div class=&quot;doc-type-tags&quot;&gt;
+        &lt;span class=&quot;doc-tag&quot;&gt;ARR&lt;/span&gt;
+        &lt;span class=&quot;doc-tag&quot;&gt;Tier &amp; Modules&lt;/span&gt;
+        &lt;span class=&quot;doc-tag&quot;&gt;SLA&lt;/span&gt;
+        &lt;span class=&quot;doc-tag&quot;&gt;Obligations&lt;/span&gt;
+        &lt;span class=&quot;doc-tag&quot;&gt;Risk Clauses&lt;/span&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;doc-type-card&quot; id=&quot;dtype-client&quot; onclick=&quot;selectDocType(&#x27;client&#x27;)&quot;&gt;
+      &lt;div class=&quot;doc-type-icon&quot;&gt;🌿&lt;/div&gt;
+      &lt;div class=&quot;doc-type-name&quot;&gt;Client Operations Document&lt;/div&gt;
+      &lt;div class=&quot;doc-type-desc&quot;&gt;Vegetation management plans, ROW documents, circuit trim schedules, pole diagrams.&lt;/div&gt;
+      &lt;div class=&quot;doc-type-tags&quot;&gt;
+        &lt;span class=&quot;doc-tag&quot;&gt;Right-of-Way&lt;/span&gt;
+        &lt;span class=&quot;doc-tag&quot;&gt;Tree Operations&lt;/span&gt;
+        &lt;span class=&quot;doc-tag&quot;&gt;Circuit Schedule&lt;/span&gt;
+        &lt;span class=&quot;doc-tag&quot;&gt;Danger Trees&lt;/span&gt;
+        &lt;span class=&quot;doc-tag&quot;&gt;Diagrams&lt;/span&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- STEP 2: Upload --&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;div class=&quot;card-label&quot;&gt;Step 2 — Upload Document&lt;/div&gt;
+  &lt;div id=&quot;dropzone&quot;
+       onclick=&quot;document.getElementById(&#x27;fileInput&#x27;).click()&quot;
+       ondragover=&quot;event.preventDefault();this.classList.add(&#x27;dragover&#x27;)&quot;
+       ondragleave=&quot;this.classList.remove(&#x27;dragover&#x27;)&quot;
+       ondrop=&quot;handleDrop(event)&quot;&gt;
+    &lt;input type=&quot;file&quot; id=&quot;fileInput&quot; accept=&quot;.pdf,.txt,.md,.docx,.csv&quot; onchange=&quot;handleFile(this.files[0])&quot;&gt;
+    &lt;div class=&quot;drop-icon&quot; id=&quot;drop-icon&quot;&gt;⬆&lt;/div&gt;
+    &lt;div class=&quot;drop-title&quot; id=&quot;drop-title&quot;&gt;Drop your document here&lt;/div&gt;
+    &lt;div class=&quot;drop-sub&quot; id=&quot;drop-sub&quot;&gt;or click to browse&lt;/div&gt;
+    &lt;div class=&quot;drop-types&quot;&gt;
+      &lt;span class=&quot;type-pill&quot;&gt;PDF&lt;/span&gt;
+      &lt;span class=&quot;type-pill&quot;&gt;TXT&lt;/span&gt;
+      &lt;span class=&quot;type-pill&quot;&gt;DOCX&lt;/span&gt;
+      &lt;span class=&quot;type-pill&quot;&gt;MD&lt;/span&gt;
+      &lt;span class=&quot;type-pill&quot;&gt;CSV&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div id=&quot;file-info&quot;&gt;
+    &lt;div class=&quot;file-icon&quot; id=&quot;file-icon&quot;&gt;📄&lt;/div&gt;
+    &lt;div class=&quot;file-details&quot;&gt;
+      &lt;div class=&quot;file-name&quot; id=&quot;file-name&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;file-size&quot; id=&quot;file-size&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;file-chars&quot; id=&quot;file-chars&quot;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;button class=&quot;remove-file&quot; onclick=&quot;removeFile()&quot;&gt;Remove&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- STEP 3: Extraction Fields (shown based on doc type) --&gt;
+&lt;div class=&quot;card&quot; id=&quot;contract-fields-card&quot;&gt;
+  &lt;div class=&quot;card-label&quot;&gt;Step 3 — Fields to Extract&lt;/div&gt;
+  &lt;div class=&quot;fields-grid&quot;&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;arr&quot;&gt; ARR (Annual Recurring Revenue)&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;tier&quot;&gt; Tier &amp; Modules to Deliver&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;dates&quot;&gt; Contract Dates &amp; Renewal Terms&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;obligations&quot;&gt; Obligations &amp; Responsibilities&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;risks&quot;&gt; Important Clauses &amp; Risks&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;other&quot;&gt; Other Useful Information&lt;/label&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;option-group&quot; style=&quot;margin-top:14px&quot;&gt;
+    &lt;label&gt;Additional Instructions&lt;/label&gt;
+    &lt;textarea id=&quot;contract-custom&quot; placeholder=&quot;e.g. Focus on penalty clauses, or extract all price escalation terms...&quot;&gt;&lt;/textarea&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot; id=&quot;client-fields-card&quot; style=&quot;display:none&quot;&gt;
+  &lt;div class=&quot;card-label&quot;&gt;Step 3 — Fields to Extract&lt;/div&gt;
+  &lt;div class=&quot;fields-grid&quot;&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;row&quot;&gt; Right-of-Way Details&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;ops&quot;&gt; Vegetation Operations&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;circuits&quot;&gt; Circuit &amp; Trim Schedule&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;cycle&quot;&gt; Maintenance Cycle &amp; Plan&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;clearance&quot;&gt; Clearance Standards&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;diagrams&quot;&gt; Diagrams &amp; Visual Elements&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;contacts&quot;&gt; Contacts &amp; Contractors&lt;/label&gt;
+    &lt;label class=&quot;field-check checked&quot;&gt;&lt;input type=&quot;checkbox&quot; checked value=&quot;other&quot;&gt; Other Important Info&lt;/label&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;option-group&quot; style=&quot;margin-top:14px&quot;&gt;
+    &lt;label&gt;Additional Instructions&lt;/label&gt;
+    &lt;textarea id=&quot;client-custom&quot; placeholder=&quot;e.g. Focus on circuits scheduled for 2024, or extract all danger tree criteria...&quot;&gt;&lt;/textarea&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- STEP 4: Model --&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;div class=&quot;card-label&quot;&gt;Step 4 — Choose Model&lt;/div&gt;
+  &lt;div class=&quot;model-grid&quot;&gt;
+    &lt;div class=&quot;model-option selected&quot; data-model=&quot;llama3.2&quot; onclick=&quot;selectModel(this)&quot;&gt;
+      &lt;div class=&quot;model-name&quot;&gt;Llama 3.2&lt;/div&gt;&lt;div class=&quot;model-meta&quot;&gt;Meta · 3B&lt;/div&gt;
+      &lt;span class=&quot;model-tag&quot;&gt;Fast&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;model-option&quot; data-model=&quot;mistral&quot; onclick=&quot;selectModel(this)&quot;&gt;
+      &lt;div class=&quot;model-name&quot;&gt;Mistral 7B&lt;/div&gt;&lt;div class=&quot;model-meta&quot;&gt;Mistral AI · 7B&lt;/div&gt;
+      &lt;span class=&quot;model-tag&quot;&gt;Balanced&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;model-option&quot; data-model=&quot;llama3.1:8b&quot; onclick=&quot;selectModel(this)&quot;&gt;
+      &lt;div class=&quot;model-name&quot;&gt;Llama 3.1 8B&lt;/div&gt;&lt;div class=&quot;model-meta&quot;&gt;Meta · 8B&lt;/div&gt;
+      &lt;span class=&quot;model-tag&quot;&gt;Best Quality&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;model-option&quot; data-model=&quot;gemma3:4b&quot; onclick=&quot;selectModel(this)&quot;&gt;
+      &lt;div class=&quot;model-name&quot;&gt;Gemma 3&lt;/div&gt;&lt;div class=&quot;model-meta&quot;&gt;Google · 4B&lt;/div&gt;
+      &lt;span class=&quot;model-tag&quot;&gt;Lightweight&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;model-option&quot; data-model=&quot;phi3&quot; onclick=&quot;selectModel(this)&quot;&gt;
+      &lt;div class=&quot;model-name&quot;&gt;Phi-3 Mini&lt;/div&gt;&lt;div class=&quot;model-meta&quot;&gt;Microsoft · 3.8B&lt;/div&gt;
+      &lt;span class=&quot;model-tag&quot;&gt;Compact&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;model-option&quot; data-model=&quot;deepseek-r1:7b&quot; onclick=&quot;selectModel(this)&quot;&gt;
+      &lt;div class=&quot;model-name&quot;&gt;DeepSeek R1&lt;/div&gt;&lt;div class=&quot;model-meta&quot;&gt;DeepSeek · 7B&lt;/div&gt;
+      &lt;span class=&quot;model-tag&quot;&gt;Reasoning&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;button id=&quot;submit-btn&quot; disabled onclick=&quot;analyze()&quot;&gt;
+  &lt;span id=&quot;btn-text&quot;&gt;↑ Upload a document to begin&lt;/span&gt;
+&lt;/button&gt;
+
+&lt;!-- Output --&gt;
+&lt;div id=&quot;output-card&quot;&gt;
+  &lt;div class=&quot;output-header&quot;&gt;
+    &lt;div class=&quot;output-title&quot;&gt;Extracted Information&lt;/div&gt;
+    &lt;div class=&quot;output-badges&quot;&gt;
+      &lt;span class=&quot;output-type-badge&quot; id=&quot;output-type-badge&quot;&gt;&lt;/span&gt;
+      &lt;span class=&quot;output-meta&quot; id=&quot;output-meta&quot;&gt;&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div id=&quot;summary-text&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;progress-bar&quot; id=&quot;progress-bar&quot;&gt;&lt;div class=&quot;progress-fill&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;status-line&quot; id=&quot;status-line&quot;&gt;Processing...&lt;/div&gt;
+  &lt;div class=&quot;error-box&quot; id=&quot;error-box&quot;&gt;&lt;/div&gt;
+
+  &lt;!-- Diagram thumbnails (client docs) --&gt;
+  &lt;div id=&quot;diagrams-section&quot;&gt;
+    &lt;div class=&quot;diagrams-label&quot;&gt;Document Pages / Diagrams&lt;/div&gt;
+    &lt;div class=&quot;diagram-grid&quot; id=&quot;diagram-grid&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;button class=&quot;copy-btn&quot; id=&quot;copy-btn&quot; style=&quot;display:none&quot; onclick=&quot;copyText()&quot;&gt;Copy Result&lt;/button&gt;
+&lt;/div&gt;
+
+&lt;!-- Lightbox --&gt;
+&lt;div id=&quot;lightbox&quot; onclick=&quot;closeLightbox()&quot;&gt;
+  &lt;button id=&quot;lightbox-close&quot; onclick=&quot;closeLightbox()&quot;&gt;✕&lt;/button&gt;
+  &lt;img id=&quot;lightbox-img&quot; src=&quot;&quot; alt=&quot;Page&quot;&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+  let selectedModel  = &#x27;llama3.2&#x27;;
+  let selectedDocType = &#x27;contract&#x27;;
+  let extractedText  = &#x27;&#x27;;
+  let pageImages     = [];
+  let serverOk       = false;
+
+  // ── Server check ──────────────────────────────────────────────────────────
+  async function checkServer() {
+    const banner = document.getElementById(&#x27;server-banner&#x27;);
+    const icon   = document.getElementById(&#x27;banner-icon&#x27;);
+    const title  = document.getElementById(&#x27;banner-title&#x27;);
+    const detail = document.getElementById(&#x27;banner-detail&#x27;);
+    detail.innerHTML = &#x27;&#x27;;
+
+    try {
+      const res = await fetch(&#x27;/ping&#x27;, { cache: &#x27;no-store&#x27; });
+      const d = await res.json();
+      if (d.status === &#x27;ok&#x27;) {
+        serverOk = true;
+        banner.className = &#x27;ok&#x27;;
+        icon.textContent = &#x27;✅&#x27;;
+        title.textContent = &#x27;Server connected&#x27;;
+        const mr = await fetch(&#x27;/models&#x27;);
+        const md = await mr.json();
+        if (md.models &amp;&amp; md.models.length &gt; 0) {
+          detail.textContent = `Ollama ready · ${md.models.length} model(s): ${md.models.slice(0,4).map(m=&gt;m.split(&#x27;:&#x27;)[0]).join(&#x27;, &#x27;)}`;
+          markAvailableModels(md.models);
+        } else {
+          detail.innerHTML = `Ollama connected but no models pulled. Run: &lt;code&gt;ollama pull llama3.2&lt;/code&gt;`;
+        }
+        return;
+      }
+    } catch {}
+
+    serverOk = false;
+    banner.className = &#x27;error&#x27;;
+    icon.textContent = &#x27;🔴&#x27;;
+    title.textContent = &#x27;Server not running&#x27;;
+    detail.innerHTML = `Start it first: &lt;code&gt;cd ~/Downloads/Doclens &amp;&amp; python3 server.py&lt;/code&gt; then reload at &lt;code&gt;http://localhost:5050&lt;/code&gt;`;
+    const btn = document.createElement(&#x27;button&#x27;);
+    btn.className = &#x27;retry-btn&#x27;; btn.textContent = &#x27;↺ Retry&#x27;;
+    btn.onclick = () =&gt; { detail.innerHTML = &#x27;Retrying...&#x27;; setTimeout(checkServer, 400); };
+    detail.appendChild(document.createElement(&#x27;br&#x27;));
+    detail.appendChild(btn);
+  }
+
+  function markAvailableModels(available) {
+    document.querySelectorAll(&#x27;.model-option&#x27;).forEach(el =&gt; {
+      const base = el.dataset.model.split(&#x27;:&#x27;)[0];
+      if (!available.some(m =&gt; m.startsWith(base))) {
+        const tag = el.querySelector(&#x27;.model-tag&#x27;);
+        if (tag) { tag.textContent = &#x27;not pulled&#x27;; tag.className = &#x27;model-tag na&#x27;; }
+      }
+    });
+  }
+
+  // ── Doc type ──────────────────────────────────────────────────────────────
+  function selectDocType(type) {
+    selectedDocType = type;
+    document.getElementById(&#x27;dtype-contract&#x27;).classList.toggle(&#x27;selected&#x27;, type === &#x27;contract&#x27;);
+    document.getElementById(&#x27;dtype-client&#x27;).classList.toggle(&#x27;selected&#x27;, type === &#x27;client&#x27;);
+    document.getElementById(&#x27;contract-fields-card&#x27;).style.display = type === &#x27;contract&#x27; ? &#x27;&#x27; : &#x27;none&#x27;;
+    document.getElementById(&#x27;client-fields-card&#x27;).style.display   = type === &#x27;client&#x27;   ? &#x27;&#x27; : &#x27;none&#x27;;
+
+    // Update dropzone hint
+    const hints = {
+      contract: { icon: &#x27;📋&#x27;, title: &#x27;Drop your contract here&#x27;, sub: &#x27;MSA, SOW, service agreement, subscription contract...&#x27; },
+      client:   { icon: &#x27;🌿&#x27;, title: &#x27;Drop your client document here&#x27;, sub: &#x27;Vegetation plan, ROW document, circuit schedule, pole diagrams...&#x27; }
+    };
+    const h = hints[type];
+    document.getElementById(&#x27;drop-icon&#x27;).textContent  = h.icon;
+    document.getElementById(&#x27;drop-title&#x27;).textContent = h.title;
+    document.getElementById(&#x27;drop-sub&#x27;).textContent   = h.sub;
+
+    // Update checkbox styles
+    document.querySelectorAll(&#x27;.field-check&#x27;).forEach(el =&gt; {
+      el.classList.toggle(&#x27;checked&#x27;, el.querySelector(&#x27;input&#x27;).checked);
+    });
+  }
+
+  // ── Model ─────────────────────────────────────────────────────────────────
+  function selectModel(el) {
+    document.querySelectorAll(&#x27;.model-option&#x27;).forEach(m =&gt; m.classList.remove(&#x27;selected&#x27;));
+    el.classList.add(&#x27;selected&#x27;);
+    selectedModel = el.dataset.model;
+  }
+
+  // ── File handling ─────────────────────────────────────────────────────────
+  function handleDrop(e) {
+    e.preventDefault();
+    document.getElementById(&#x27;dropzone&#x27;).classList.remove(&#x27;dragover&#x27;);
+    if (e.dataTransfer.files[0]) handleFile(e.dataTransfer.files[0]);
+  }
+
+  async function handleFile(file) {
+    if (!file) return;
+    const charsEl = document.getElementById(&#x27;file-chars&#x27;);
+    document.getElementById(&#x27;file-name&#x27;).textContent = file.name;
+    document.getElementById(&#x27;file-size&#x27;).textContent = formatSize(file.size);
+    document.getElementById(&#x27;file-icon&#x27;).textContent = fileIcon(file.name);
+    document.getElementById(&#x27;file-info&#x27;).style.display = &#x27;flex&#x27;;
+    charsEl.textContent = &#x27;Parsing...&#x27;; charsEl.className = &#x27;file-chars&#x27;;
+    extractedText = &#x27;&#x27;; pageImages = [];
+
+    if (!serverOk) {
+      charsEl.textContent = &#x27;⚠ Server not running&#x27;; charsEl.className = &#x27;file-chars err&#x27;; return;
+    }
+
+    const fd = new FormData();
+    fd.append(&#x27;file&#x27;, file);
+    fd.append(&#x27;doc_type&#x27;, selectedDocType);
+
+    try {
+      const res  = await fetch(&#x27;/extract&#x27;, { method: &#x27;POST&#x27;, body: fd });
+      const data = await res.json();
+      if (data.error) { charsEl.textContent = &#x27;⚠ &#x27; + data.error; charsEl.className = &#x27;file-chars err&#x27;; return; }
+      extractedText = data.text;
+      pageImages    = data.pages || [];
+      const note    = data.trimmed ? &#x27; (large doc — trimmed to 60k chars)&#x27; : &#x27;&#x27;;
+      charsEl.textContent = `✓ ${data.chars.toLocaleString()} chars extracted · ${data.page_count || 0} pages${note}`;
+      charsEl.className   = data.trimmed ? &#x27;file-chars warn&#x27; : &#x27;file-chars ok&#x27;;
+      document.getElementById(&#x27;submit-btn&#x27;).disabled = false;
+      document.getElementById(&#x27;btn-text&#x27;).textContent = selectedDocType === &#x27;contract&#x27;
+        ? &#x27;⬡ Extract Contract Data&#x27; : &#x27;⬡ Analyze Client Document&#x27;;
+    } catch (e) {
+      charsEl.textContent = &#x27;⚠ &#x27; + e.message; charsEl.className = &#x27;file-chars err&#x27;;
+    }
+  }
+
+  function removeFile() {
+    extractedText = &#x27;&#x27;; pageImages = [];
+    document.getElementById(&#x27;file-info&#x27;).style.display = &#x27;none&#x27;;
+    document.getElementById(&#x27;fileInput&#x27;).value = &#x27;&#x27;;
+    document.getElementById(&#x27;submit-btn&#x27;).disabled = true;
+    document.getElementById(&#x27;btn-text&#x27;).textContent = &#x27;↑ Upload a document to begin&#x27;;
+  }
+
+  // ── Build prompt ──────────────────────────────────────────────────────────
+  function buildPrompt() {
+    const customContract = document.getElementById(&#x27;contract-custom&#x27;).value.trim();
+    const customClient   = document.getElementById(&#x27;client-custom&#x27;).value.trim();
+
+    if (selectedDocType === &#x27;contract&#x27;) {
+      const fields = [...document.querySelectorAll(&#x27;#contract-fields-card .field-check input:checked&#x27;)]
+        .map(i =&gt; i.value);
+      const fieldMap = {
+        arr:         &#x27;## 1. ARR (Annual Recurring Revenue)\nExtract all ARR figures, pricing tiers, revenue amounts, currency, and any conditions affecting revenue.&#x27;,
+        tier:        &#x27;## 2. Tier &amp; Modules to Deliver\nExtract the service tier (Basic/Standard/Premium/Enterprise etc.) and all modules, features, or deliverables included in that tier.&#x27;,
+        dates:       &#x27;## 3. Contract Dates &amp; Renewal Terms\nExtract start date, end date, renewal terms, notice periods, and auto-renewal clauses.&#x27;,
+        obligations: &#x27;## 4. Obligations &amp; Responsibilities\nList key obligations for each party involved.&#x27;,
+        risks:       &#x27;## 5. Important Clauses &amp; Risks\nHighlight unusual, restrictive, or high-risk clauses — termination, liability caps, IP ownership, exclusivity, penalties.&#x27;,
+        other:       &#x27;## 6. Other Useful Information\nAny other commercially important details not captured above.&#x27;
+      };
+      const sections = fields.map(f =&gt; fieldMap[f] || &#x27;&#x27;).filter(Boolean).join(&#x27;\n\n&#x27;);
+      let prompt = `You are a contract analysis expert. Extract the following from the contract document below.\n\nFor each section, if the information is not present write &quot;Not found in document.&quot;\nRespond ONLY with the structured extraction, no preamble.\n\n${sections}`;
+      if (customContract) prompt += `\n\nAdditional instructions: ${customContract}`;
+      prompt += `\n\nContract Document:\n---\n${extractedText}\n---`;
+      return prompt;
+
+    } else {
+      const fields = [...document.querySelectorAll(&#x27;#client-fields-card .field-check input:checked&#x27;)]
+        .map(i =&gt; i.value);
+      const fieldMap = {
+        row:       &#x27;## 1. Right-of-Way (ROW) Information\nExtract easement details, ROW widths, ownership types (private/state/federal), and legal or access considerations.&#x27;,
+        ops:       &#x27;## 2. Vegetation Management Operations\nExtract all operations: tree trimming specifications, tree removal conditions, danger tree criteria, flat cutting, pruning methods, and any chemical/biological control.&#x27;,
+        circuits:  &#x27;## 3. Circuit &amp; Trim Schedule\nExtract ALL circuit names/numbers, their mileage, and scheduled or last trim year. Present as a formatted table.&#x27;,
+        cycle:     &#x27;## 4. Maintenance Cycle &amp; Planning\nExtract the maintenance cycle target, annual mileage targets, funding information, and overall plan timeline.&#x27;,
+        clearance: &#x27;## 5. Clearance Standards\nExtract tree-to-conductor clearance requirements, voltage levels, and minimum clearance distances.&#x27;,
+        diagrams:  &#x27;## 6. Diagrams &amp; Visual Elements\nList all diagrams, maps, figures, or visual elements mentioned in the document (pole diagrams, territory maps, circuit maps, etc.).&#x27;,
+        contacts:  &#x27;## 7. Contacts &amp; Contractor Information\nExtract contractor names, contact numbers, crew requirements, and operational staff details.&#x27;,
+        other:     &#x27;## 8. Other Important Information\nAny other operationally significant information not captured above.&#x27;
+      };
+      const sections = fields.map(f =&gt; fieldMap[f] || &#x27;&#x27;).filter(Boolean).join(&#x27;\n\n&#x27;);
+      let prompt = `You are an expert in vegetation management and utility right-of-way operations. Extract the following from the client document below.\n\nFor each section, if the information is not present write &quot;Not found in document.&quot;\nRespond ONLY with the structured extraction, no preamble.\n\n${sections}`;
+      if (customClient) prompt += `\n\nAdditional instructions: ${customClient}`;
+      prompt += `\n\nClient Document:\n---\n${extractedText}\n---`;
+      return prompt;
+    }
+  }
+
+  // ── Analyze ───────────────────────────────────────────────────────────────
+  async function analyze() {
+    if (!extractedText) return;
+
+    const btn        = document.getElementById(&#x27;submit-btn&#x27;);
+    const outputCard = document.getElementById(&#x27;output-card&#x27;);
+    const summaryEl  = document.getElementById(&#x27;summary-text&#x27;);
+    const progressEl = document.getElementById(&#x27;progress-bar&#x27;);
+    const statusEl   = document.getElementById(&#x27;status-line&#x27;);
+    const errorEl    = document.getElementById(&#x27;error-box&#x27;);
+    const copyBtn    = document.getElementById(&#x27;copy-btn&#x27;);
+    const diagSec    = document.getElementById(&#x27;diagrams-section&#x27;);
+    const diagGrid   = document.getElementById(&#x27;diagram-grid&#x27;);
+    const typeBadge  = document.getElementById(&#x27;output-type-badge&#x27;);
+
+    btn.disabled = true;
+    document.getElementById(&#x27;btn-text&#x27;).textContent = &#x27;⬡ Analyzing...&#x27;;
+    outputCard.style.display = &#x27;block&#x27;;
+    summaryEl.textContent = &#x27;&#x27;;
+    progressEl.style.display = &#x27;block&#x27;;
+    statusEl.style.display = &#x27;block&#x27;;
+    statusEl.textContent = `⬡ ${selectedModel} is analyzing your ${selectedDocType} document...`;
+    errorEl.style.display = &#x27;none&#x27;;
+    copyBtn.style.display = &#x27;none&#x27;;
+    diagSec.style.display = &#x27;none&#x27;;
+
+    document.getElementById(&#x27;output-meta&#x27;).textContent = selectedModel;
+    if (selectedDocType === &#x27;contract&#x27;) {
+      typeBadge.textContent = &#x27;📋 Contract&#x27;; typeBadge.className = &#x27;output-type-badge contract&#x27;;
+    } else {
+      typeBadge.textContent = &#x27;🌿 Client Document&#x27;; typeBadge.className = &#x27;output-type-badge client&#x27;;
+    }
+
+    const prompt = buildPrompt();
+
+    try {
+      const res = await fetch(&#x27;/summarize&#x27;, {
+        method: &#x27;POST&#x27;,
+        headers: { &#x27;Content-Type&#x27;: &#x27;application/json&#x27; },
+        body: JSON.stringify({ model: selectedModel, prompt })
+      });
+
+      progressEl.style.display = &#x27;none&#x27;;
+      statusEl.style.display = &#x27;none&#x27;;
+
+      const reader  = res.body.getReader();
+      const decoder = new TextDecoder();
+      let result = &#x27;&#x27;;
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        const lines = decoder.decode(value).split(&#x27;\n&#x27;).filter(Boolean);
+        for (const line of lines) {
+          try {
+            const data = JSON.parse(line);
+            if (data.error) throw new Error(data.error);
+            if (data.response) { result += data.response; summaryEl.textContent = result; }
+          } catch(e) { if (e.message &amp;&amp; !e.message.includes(&#x27;JSON&#x27;)) throw e; }
+        }
+      }
+
+      if (result.trim()) copyBtn.style.display = &#x27;inline-block&#x27;;
+
+      // Show page images for client docs
+      if (selectedDocType === &#x27;client&#x27; &amp;&amp; pageImages.length &gt; 0) {
+        diagGrid.innerHTML = &#x27;&#x27;;
+        pageImages.forEach(p =&gt; {
+          const div = document.createElement(&#x27;div&#x27;);
+          div.className = &#x27;diagram-thumb&#x27;;
+          div.onclick = () =&gt; openLightbox(`data:image/png;base64,${p.base64}`);
+          div.innerHTML = `
+            &lt;img src=&quot;data:image/png;base64,${p.base64}&quot; alt=&quot;Page ${p.page}&quot;&gt;
+            &lt;div class=&quot;diagram-thumb-label&quot;&gt;Page ${p.page}&lt;/div&gt;`;
+          diagGrid.appendChild(div);
+        });
+        diagSec.style.display = &#x27;block&#x27;;
+      }
+
+    } catch (err) {
+      progressEl.style.display = &#x27;none&#x27;;
+      statusEl.style.display = &#x27;none&#x27;;
+      errorEl.textContent = err.message;
+      errorEl.style.display = &#x27;block&#x27;;
+    }
+
+    btn.disabled = false;
+    document.getElementById(&#x27;btn-text&#x27;).textContent = selectedDocType === &#x27;contract&#x27;
+      ? &#x27;⬡ Extract Contract Data&#x27; : &#x27;⬡ Analyze Client Document&#x27;;
+  }
+
+  // ── Lightbox ──────────────────────────────────────────────────────────────
+  function openLightbox(src) {
+    document.getElementById(&#x27;lightbox-img&#x27;).src = src;
+    document.getElementById(&#x27;lightbox&#x27;).classList.add(&#x27;open&#x27;);
+  }
+  function closeLightbox() {
+    document.getElementById(&#x27;lightbox&#x27;).classList.remove(&#x27;open&#x27;);
+  }
+
+  function copyText() {
+    navigator.clipboard.writeText(document.getElementById(&#x27;summary-text&#x27;).textContent).then(() =&gt; {
+      const b = document.getElementById(&#x27;copy-btn&#x27;);
+      b.textContent = &#x27;Copied!&#x27;;
+      setTimeout(() =&gt; b.textContent = &#x27;Copy Result&#x27;, 2000);
+    });
+  }
+
+  // Checkbox style sync
+  document.querySelectorAll(&#x27;.field-check input&#x27;).forEach(inp =&gt; {
+    inp.addEventListener(&#x27;change&#x27;, () =&gt; {
+      inp.closest(&#x27;.field-check&#x27;).classList.toggle(&#x27;checked&#x27;, inp.checked);
+    });
+  });
+
+  function fileIcon(name) {
+    const ext = name.split(&#x27;.&#x27;).pop().toLowerCase();
+    return { pdf:&#x27;📕&#x27;, txt:&#x27;📄&#x27;, md:&#x27;📝&#x27;, docx:&#x27;📘&#x27;, csv:&#x27;📊&#x27; }[ext] || &#x27;📄&#x27;;
+  }
+  function formatSize(b) {
+    if (b &lt; 1024) return b + &#x27; B&#x27;;
+    if (b &lt; 1048576) return (b/1024).toFixed(1) + &#x27; KB&#x27;;
+    return (b/1048576).toFixed(1) + &#x27; MB&#x27;;
+  }
+
+  checkServer();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre></details><details><summary>requirements.txt</summary><pre><code>flask
+flask-cors
+pymupdf
+python-docx
+</code></pre></details></dialog><dialog id="segment-shortlisting"><button class="x" aria-label="Close">×</button><h2>Network segment shortlisting</h2><p>Finds continuous stretches of line of a target length that best match chosen attributes.</p><h4>How it works</h4><ul><li>Reads Shapefile or GeoPackage layers in the browser</li><li>Builds a connectivity graph of spans</li><li>Slides a window along each chain and ranks by match rate</li></ul><h4>Status</h4><p>Working browser tool.</p><h4>Code</h4><p class="ph">Code sample coming soon.</p></dialog><dialog id="inspection-priority"><button class="x" aria-label="Close">×</button><h2>Inspection priority scoring</h2><p>Scores assets for defects and proposes inspection routes.</p><h4>How it works</h4><ul><li>GeoPandas spatial joins and scoring</li><li>Grows candidate routes to a target length and removes near-duplicates</li><li>Outputs a workbook and an interactive Leaflet map</li></ul><h4>Status</h4><p>Completed analysis.</p><h4>Code</h4><p class="ph">Code sample coming soon.</p></dialog><dialog id="data-checklist"><button class="x" aria-label="Close">×</button><h2>Data checklist analyser</h2><p>Checks a ZIP of mixed data files against a required list of fields.</p><h4>How it works</h4><ul><li>Reads files in the browser</li><li>Matches column names to checklist items</li><li>Lists what is missing</li></ul><h4>Status</h4><p>Prototype.</p><h4>Code</h4><p class="ph">Code sample coming soon.</p></dialog><footer>Susheel Srinivas</footer><script>
+const roles=["Project Management","Engagement Management","Customer Success","Analytics Leadership","AI Implementation"];
+const el=document.getElementById('type');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ let r=0,n=roles[0].length,del=true;
+ (function t(){const w=roles[r];el.textContent=w.slice(0,n);
+  if(del){if(n>0){n--}else{del=false;r=(r+1)%roles.length}}else{if(n<w.length){n++}else{del=true;return setTimeout(t,1600)}}
+  setTimeout(t,del?35:70)})();
+}
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');
+ const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.1});
+ document.querySelectorAll('.rv').forEach(c=>o.observe(c));}
+document.querySelectorAll('.open').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.d).showModal());document.querySelectorAll('dialog').forEach(d=>{d.querySelector('.x').onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()}});</script></body></html>
